@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047L"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGACTIVITYCATEGORY",
+      "I_CADUNNINGACTIVITYTEXT"
+    ]
+  }
+}

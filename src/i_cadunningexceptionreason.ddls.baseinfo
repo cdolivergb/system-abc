@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFKPKDUN"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGEXCEPTIONREASONTEXT"
+    ]
+  }
+}

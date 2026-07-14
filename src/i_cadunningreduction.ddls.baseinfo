@@ -1,0 +1,13 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "FKKMAREDUCT"
+    ],
+    "ASSOCIATED": [
+      "I_BUSINESSPARTNER",
+      "I_CADUNNINGHEADER",
+      "I_CONTRACTACCOUNTHEADER",
+      "I_CONTRACTACCOUNTPARTNER"
+    ]
+  }
+}

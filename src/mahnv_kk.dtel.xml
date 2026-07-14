@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MAHNV_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MAHNV_KK</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>20</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Procedure</DDTEXT>
+    <REPTEXT>Dunning Procedure</REPTEXT>
+    <SCRTEXT_S>Procedure</SCRTEXT_S>
+    <SCRTEXT_M>Dunning Proc.</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Procedure</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <SHLPNAME>FKK_MAHNV</SHLPNAME>
+    <SHLPFIELD>MAHNV</SHLPFIELD>
+    <DEFFDNAME>DUNN_PROC</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnverfahren</DDTEXT>
+     <REPTEXT>Mahnverfahren</REPTEXT>
+     <SCRTEXT_S>Mahnverf</SCRTEXT_S>
+     <SCRTEXT_M>Mahnverfahren</SCRTEXT_M>
+     <SCRTEXT_L>Mahnverfahren</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Procedimiento de reclamación</DDTEXT>
+     <REPTEXT>Proced.reclamación</REPTEXT>
+     <SCRTEXT_S>ProcedRecl</SCRTEXT_S>
+     <SCRTEXT_M>Proced.reclam.</SCRTEXT_M>
+     <SCRTEXT_L>Proced.reclamación</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNV_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0027</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00019</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNV_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00027</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Schlüssel, unter dem ein</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:GLOS.3526B840AFAB52B9E10000009B38F974&gt;Mahnverfahren&lt;/&gt; definiert</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ist.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Verwendung&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Bewirkt, dass mit der Ausführung des Mahnprogramms die mahnfälligen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Posten entsprechend den Einstellungen im Mahnverfahren gemahnt und die</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahndaten in der Mahnhistorie festgehalten werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Damit das Programm die für die mahnfälligen Posten relevanten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnverfahren identifizieren kann, ordnen Sie im Dialog (bzw. bei der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Vorbereitung der Datenübernahme) den Schlüssel des gewünschten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnverfahrens zu - entweder auf der Ebene der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:GLOS.Vertragskonto&gt;Vertragskonten&lt;/&gt; oder auf der Ebene der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>einzelnen Belegpositionen im Beleg.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Hinweis für das Mahnen nach Mahnverfahren der Branchenkomponente</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Versicherung&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Die Verknüpfung von Stammdaten (Vertragskonto bzw. Versicherungsobjekt)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>mit einem Mahnverfahren erfolgt beim Inkasso/Exkasso für Versicherungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>über die Mahnvariante. Zusätzlich können Sie ein Mahnverfahren für</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>einzelne Belegpositionen angeben. In diesem Fall werden die Angaben in</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>den Stammdaten übersteuert.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNV_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0027</VERSION>
+      <TXTLINES>00017</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNV_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00027</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Key that defines a &lt;DS:GLOS.3526B840AFAB52B9E10000009B38F974&gt;dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedure&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Verwendung&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Has the effect that the items due for dunning are dunned during</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>execution of the dunning program, as specified in the dunning procedure,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>and that the dunning data is stored in the dunning history.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>In order to ensure that the program can identify the dunning procedures</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>relevant for the items due for dunning, assign the key for the desired</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning procedure online (or during preparations for data transfer) –</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>either on &lt;DS:GLOS.Vertragskonto&gt;contract account&lt;/&gt; level or on the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>level of the individual line items in the document.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Notes for dunning by dunning procedure in the industry component</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Insurance&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Master data (contract account or insurance object) is linked with a</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning procedure via the dunning variant for collections/disbursements</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>for insurance. You can also specify a dunning procedure for individual</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>document items. In this case, this overwrites the details in the master</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>data.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNV_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0027</VERSION>
+      <TXTLINES>00017</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNV_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00027</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Clave con la que se ha definido un procedimiento de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Verwendung&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Implica que, con la ejecución del programa de reclamación, se reclamen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>las partidas vencidas para reclamación implicadas de acuerdo con las</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>parametrizaciones del procedimiento de reclamación y se retengan los</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>datos en el historial de reclamaciones.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Para que el programa pueda identificar el procedimiento de reclamación</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>relevante para las partidas reclamables, en la ventana de diálogo (o al</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>preparar la transferencia de datos) se debe asignar la clave del</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedimiento de reclamación requerido, sea a nivel de las cuentas de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contrato o a nivel de las posiciones individuales del documento.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Nota para las reclamaciones según el procedimiento de reclamación</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>para el componente empresarial Seguros&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El enlace de datos maestros (cuenta contrato y objeto del seguro) con un</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedimiento de reclamación se lleva a cabo en Cobros/Pagos para</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>seguros mediante la variante de reclamación. Además, se puede indicar un</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedimiento de reclamación para posiciones de documento individuales.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>En este caso, se sustituirán los datos en los datos maestros.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

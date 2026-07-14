@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFKPKDUNT"
+    ],
+    "ASSOCIATED": [
+      "I_LANGUAGE"
+    ]
+  }
+}

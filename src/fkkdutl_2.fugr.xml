@@ -1,0 +1,1103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>Dunning Telephone List: Transfer</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LFKKDUTL_2TOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLFKKDUTL_2</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>FKK_CALLLIST_CRM_9010</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>RFCDEST</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_CODU</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>XFELD</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>RT_DFKKCFDUNTEL</PARAMETER>
+       <DBSTRUCT>DFKKCFDUNTEL</DBSTRUCT>
+      </RSTBL>
+     </TABLES>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>TRANSFER_FAILED</EXCEPTION>
+      </RSEXC>
+      <RSEXC>
+       <EXCEPTION>NO_DESTINATION_AVAILABLE</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_CODU</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>RT_DFKKCFDUNTEL</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>TRANSFER_FAILED</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NO_DESTINATION_AVAILABLE</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>FKK_SAMPLE_9010</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>RFCDEST</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_CODU</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>XFELD</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>RT_DFKKCFDUNTEL</PARAMETER>
+       <DBSTRUCT>DFKKCFDUNTEL</DBSTRUCT>
+      </RSTBL>
+     </TABLES>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>TRANSFER_FAILED</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_CODU</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>RT_DFKKCFDUNTEL</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>TRANSFER_FAILED</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>FKK_SAMPLE_9012</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_LAUFD</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>FKKMAKO-LAUFD</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_LAUFI</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>FKKMAKO-LAUFI</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_STDBK</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>FKKMAKO-STDBK</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_CODU</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>XFELD</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>RFCDEST</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>IT_DFKKCFDUNTEL</PARAMETER>
+       <DBSTRUCT>DFKKCFDUNTEL</DBSTRUCT>
+       <OPTIONAL>X</OPTIONAL>
+      </RSTBL>
+     </TABLES>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NOT_SUCCESSFUL</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_LAUFD</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_LAUFI</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_STDBK</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_CODU</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>IT_DFKKCFDUNTEL</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NOT_SUCCESSFUL</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>FKK_SAMPLE_9013</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>RFCDEST</TYP>
+      </RSIMP>
+     </IMPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NOT_SUCCESSFUL</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_RFCDEST</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NOT_SUCCESSFUL</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>FKK_TRANSFER_CALL_LIST</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_BASICS</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>FKK_MAD_BASICS</TYP>
+      </RSIMP>
+     </IMPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_BASICS</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>FKK_TRANSFER_CALL_LIST_1799</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_FKKCOCC</PARAMETER>
+       <DBFIELD>FKKCOCC</DBFIELD>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_FKK_PROT</PARAMETER>
+       <DBFIELD>FKKPROT</DBFIELD>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_BASICS</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>FKK_MAD_BASICS</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>T_FIMSG</PARAMETER>
+       <DBSTRUCT>FIMSG</DBSTRUCT>
+      </RSTBL>
+      <RSTBL>
+       <PARAMETER>T_FKKCOINFO</PARAMETER>
+       <DBSTRUCT>FKKCOINFO</DBSTRUCT>
+      </RSTBL>
+      <RSTBL>
+       <PARAMETER>T_PROT_GPART</PARAMETER>
+       <DBSTRUCT>FKKR_GPART</DBSTRUCT>
+       <OPTIONAL>X</OPTIONAL>
+      </RSTBL>
+      <RSTBL>
+       <PARAMETER>T_PROT_VKONT</PARAMETER>
+       <DBSTRUCT>FKKR_VKONT</DBSTRUCT>
+       <OPTIONAL>X</OPTIONAL>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_FKKCOCC</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_FKK_PROT</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_BASICS</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>T_FIMSG</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>T_FKKCOINFO</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>T_PROT_GPART</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>T_PROT_VKONT</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+   <LONGTEXTS_FKK_CALLLIST_CRM_9010>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_CALLLIST_CRM_9010</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0002</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00065</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_CALLLIST_CRM_9010</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>Der Musterbaustein dient zur Überleitung von FI-CA</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Anfrufeinträgen(Tabelle DFKKCFDUNTEL) in den CRM Server um dort</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Anruflisten zu erzeugen. Der Baustein unterstützt die Überleitung für</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Einträge zu:</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>Posten Mahnungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>Eingangskorrespondenz Mahnungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>Hierzu muss pro Anrufliste, die erzeugt werden soll der CRM Baustein</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>CRM_FICA_CALLIST_CREATE gerufen werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>Der Baustein enthält folgende Schnittstellen:</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>is_fica_call_list - Darin können die Kopfdaten der Anrufliste über</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>folgende Parameter gesetzt werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>   NAME_PREFIX - Name der Anrufliste</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>ACTIVATE_ASSIGNED_LISTS - Soforige Aktivierung(Nur möglich wenn</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Benutzer, bzw. einer Benutzergruppe zugeordnet ist)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>AGENT_GUID - GUID des für die Abarbeitung zuständigen Agenten(optional</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>kann auch nur die ID gesetzt sein)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>AGENT_ID</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TYPE - Ordertyp für die Anrufgenerierung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_DATE_FROM  - Gültigkeitszeitraum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_DATE_TO</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TIME_FROM</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TIME_TO</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TIME_ZONE</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TST_FROM</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PROC_TST_TO</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>SCHEDULE_TYPE A,,= Anrufzeiten, B = Warenannahmezeiten, C =</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Besuchszeiten.  Im CRM Geschäftspartner müssen die entsprechenden Zeiten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>gepflegt sein. Ansonsten kommt es zu Fehlermeldungen, ausser</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>CREATE_WITHOUT = &apos;X&apos; ist gesetzt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>CREATE_WITHOUT - Generierung auch ohne Zeitangaben</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>RESPONSIBLE_USER - Zuständiger Benutzer Anrufliste -</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Anruflistengenerierung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PRIORITY  - Anruflisten Priorität</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>CAPACITY  - Anruflistenkapazität</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>GRP_BY_RESPUSER - Gruppierung der Anrufliste nach Zuständiger</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>GRP_BY_DAY - Gruppierung der Anrufliste nach Tag</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>GRP_BY_AGENT - Gruppierung der Anrufliste nach Agent</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>DEFAULT_ORG - Für die Abarbeitung Zuständige Organisation</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>ICWEB_SCRIPT - Script das für die Abarbeitung der Anrufliste verwendet</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>werden sill</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>Über den Parameter ct_fica_call_entry werden die Anruflisteneinträge mit</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>folgenden Parametern übergeben.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>BUAG_GUID - GUID der Geschäftsvereinbarung(Bei Mahnungen mit</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Vertragskontobezug(optional kann die ID verwendet werden)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>BUAG_ID</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PARTNER_GUID - GUID des Geschäftspartners(optional kann auch nur die ID</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>gesetzt sein)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>PARTNER_ID</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>DESCRIPTION - Beschreibung die für den erzeugten Vorgang verwendet wird</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>REASON_CODE_GROUP - Codegruppe für den CRM Vorgang</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>REASON_CODE  - Code für den CRM Vorgang</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>REF_OBJKEY - Hier wird das BOR Objekt für die Mahnung, bzw.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Eingangsmahnungsobjekt übergeben.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>REF_OBJTYPE - Die Verknüpfung erscheint dann als Objekt Verknüpfung im</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>CRM Vorgang</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>REF_LOGSYS - Logisches System zum verknüpften Objekt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>CPARTNER_GUID - GUID der Kontaktperson in einem B2B Szenario(optional</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>kann auch nur die ID gesetzt sein)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>CPARTNER_ID -</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>VTREF_OBJKEY - BOR Schlüssel des Vertragsobjekts(optional) - Das BOR</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Objekt erscheint dann als Verknüpfung im CRM Vorgang</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>VTREF_OBJTYPE - BOR Typ des Vertragsobjekts(optional)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>*</TDFORMAT>
+       <TDLINE>Weitere Informationen finden sie zur Hilfe der Transaktion</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>CRMD_CALL_LIST im CRM Server, da dort der gleiche API Baustein wie beim</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Aufruf von CRM_FICA_CALLIST_CREATE verwendet wird.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_FKK_CALLLIST_CRM_9010>
+   <LONGTEXTS_FKK_SAMPLE_9010>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9010</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0002</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9010</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der vorliegende Funktionsbaustein definiert die Schnittstelle des</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunktes 9010.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Zeitpunkt wird im Report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt; aufgerufen. Zum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunkt 9010 soll genau ein Eintrag aus der Telefonliste Mahnung an</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ein anderes System (z.B. CRM) weitergeleitet werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9010</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0002</VERSION>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9010</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This function module defines the interface for event 9010.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The event is called in report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt;. In event 9010,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>exactly one entry from the dunning telephone list is to be forwarded to</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>another system (for example, CRM).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_FKK_SAMPLE_9010>
+   <LONGTEXTS_FKK_SAMPLE_9012>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9012</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0003</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9012</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der vorliegende Funktionsbaustein definiert die Schnittstelle des</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunktes 9012.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Zeitpunkt wird im Report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt; aufgerufen. Zum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunkt 9012 wird die Überleitung von Einträgen aus der Telefonliste</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>für Mahnung an ein anderes System (z.B. CRM) eröffnet.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9012</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0003</VERSION>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9012</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This function module defines the interface for event 9012.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The event is called in report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt;. In event 9012,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the transfer of entries from the telephone list for dunning to another</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>system (for example, CRM) is opened.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_FKK_SAMPLE_9012>
+   <LONGTEXTS_FKK_SAMPLE_9013>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9013</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0003</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9013</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der vorliegende Funktionsbaustein definiert die Schnittstelle des</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunktes 9013.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Zeitpunkt wird im Report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt; aufgerufen. Zum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunkt 9013 wird die Überleitung einer Telefonliste für Mahnungen an</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ein anderes System (z.B. CRM) abgeschlossen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_SAMPLE_9013</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0003</VERSION>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_SAMPLE_9013</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FUNCTIONALITY&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This function module defines the interface for event 9013.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The event is called in report &lt;LS&gt;RFKKMADUTLTRANF&lt;/&gt;. In event 9013,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the transfer of a telephone list for dunning to another system (for</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>example, CRM) is closed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;HINTS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FURTHER_SOURCES_OF_INF&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_HINW_EVENT OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_FKK_SAMPLE_9013>
+   <LONGTEXTS_FKK_TRANSFER_CALL_LIST_1799>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_TRANSFER_CALL_LIST_1799</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0005</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_TRANSFER_CALL_LIST_1799</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00005</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>Funktionsumfang</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Zeitpunkt 1799 wird vom Aktivitätenrahmenprogramm nach der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Bearbeitung des allerletzten Intervalls ausgelöst.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Standardmäßig ist an dieser Stelle keine Bearbeitung vorgesehen. Sie</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>können jedoch einen installationsspezifischen Baustein hinterlegen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>Einsatzbereich</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Massenaktivitäten</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>FU</ID>
+      <OBJECT>FKK_TRANSFER_CALL_LIST_1799</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>T</TYP>
+      <VERSION>0005</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>FKK_TRANSFER_CALL_LIST_1799</TDNAME>
+      <TDID>FU</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00005</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>Scope of Functions</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Event 1799 is triggered by the main activities program after the final</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>interval has been processed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>As standard, no processing is defined at this point. However, you can</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>define an installation-specific module.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U4</TDFORMAT>
+       <TDLINE>Area of Implementation</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Mass Activities</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS_FKK_TRANSFER_CALL_LIST_1799>
+  </asx:values>
+ </asx:abap>
+</abapGit>

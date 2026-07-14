@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MANSP_LST_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR5</DOMNAME>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>List of Dunning Lock Reasons</DDTEXT>
+    <SCRTEXT_S>Dunn. Lock</SCRTEXT_S>
+    <SCRTEXT_M>Dunning Locks</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Lock Reasons</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Liste von Mahnsperrgründen</DDTEXT>
+     <SCRTEXT_S>Mahnsperre</SCRTEXT_S>
+     <SCRTEXT_M>Mahnsperren</SCRTEXT_M>
+     <SCRTEXT_L>Mahnsperrgründe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Lista de razones de bloqueo de reclamación</DDTEXT>
+     <SCRTEXT_S>Bloq.recl.</SCRTEXT_S>
+     <SCRTEXT_M>Bloq.reclam.</SCRTEXT_M>
+     <SCRTEXT_L>Razones bloq.reclam.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

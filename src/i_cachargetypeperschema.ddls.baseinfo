@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047K"
+    ],
+    "ASSOCIATED": [
+      "I_CACHARGESSCHEMA",
+      "I_CACHARGETYPE"
+    ]
+  }
+}

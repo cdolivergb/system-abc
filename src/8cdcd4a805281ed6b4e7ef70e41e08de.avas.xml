@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_AVAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AVAS>
+    <HEADER>
+     <GUID>8CDCD4A805281ED6B4E7EF70E41E08DE</GUID>
+     <ATTRIBUTE>TRANSLATION_DEPTH</ATTRIBUTE>
+     <OBJECT>
+      <TROBJTYPE>DEVC</TROBJTYPE>
+      <SOBJ_NAME>FKK_DUNNING</SOBJ_NAME>
+     </OBJECT>
+    </HEADER>
+    <VALUES>
+     <CLS_VALUE_ASSIGNMENT>
+      <VALUE>TRANSL_BEU</VALUE>
+      <ICON>@A0@</ICON>
+     </CLS_VALUE_ASSIGNMENT>
+    </VALUES>
+   </AVAS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,13 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_CADUNNINGHISTORY"
+    ],
+    "ASSOCIATED": [
+      "I_BUSINESSPARTNER"
+    ],
+    "BASE": [
+      "I_CADUNNINGHISTORY"
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MAHNS_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MAHNS_KK</DOMNAME>
+    <HEADLEN>20</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Level</DDTEXT>
+    <REPTEXT>Dunning Level</REPTEXT>
+    <SCRTEXT_S>Dun. Level</SCRTEXT_S>
+    <SCRTEXT_M>Dunning Level</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Level</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>DUNN_LEVEL</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnstufe</DDTEXT>
+     <REPTEXT>Mahnstufe</REPTEXT>
+     <SCRTEXT_S>Mahnstufe</SCRTEXT_S>
+     <SCRTEXT_M>Mahnstufe</SCRTEXT_M>
+     <SCRTEXT_L>Mahnstufe</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Nivel reclamación</DDTEXT>
+     <REPTEXT>Nivel reclamación</REPTEXT>
+     <SCRTEXT_S>Niv.recl.</SCRTEXT_S>
+     <SCRTEXT_M>Nivel reclam.</SCRTEXT_M>
+     <SCRTEXT_L>Nivel reclamación</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNS_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0015</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00016</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNS_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00015</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Spezifiziert den Status in einem aus mehreren Mahnungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>bestehenden Prozess. Mahnstufen werden sowohl Mahnungen als auch</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>einzelnen Forderungen einer Mahnung zugewiesen. Die vom Mahnlauf</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>durchgeführten Mahnaktivitäten bestimmen sich im wesentlichen aus der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnstufe der Mahnung.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Posten, die noch nicht gemahnt wurden, haben keine Mahnstufe, formal</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>also Mahnstufe 0. Wird ein offener Posten im Mahnlauf erfasst und sind</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>seit dem &lt;DS:DE.FAEDN_KK&gt;Fälligkeitsdatum&lt;/&gt; mehr als die in der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>nächsthöheren Mahnstufe hinterlegten &lt;DS:DE.VERTG_KK&gt;Verzugstage&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>vergangen, wird der Posten dieser Mahnstufe zugeordnet. Wenn der Posten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>offen bleibt, behält er diese Mahnstufe, bis ein späterer Mahnlauf ihn</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>typischerweise, falls die Verzugstage und der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.RHYTH_KK&gt;Mahnrhythmus&lt;/&gt; es erlauben, auf die nächsthöhere</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnstufe bringt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Die Mahnstufen müssen für jedes Mahnverfahren mit 1 beginnen und</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>fortlaufend nummeriert sein.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNS_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0015</VERSION>
+      <TXTLINES>00015</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNS_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00015</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Specifies the status in a process that consists of several dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>notices. Dunning levels have both dunning notices and individual</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>receivables of a dunning notice assigned to them. The dunning activities</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>carried out by the dunning run are mostly determined from the dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>level of the dunning notice.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Items that were not dunned have no dunning level, that is, dunning level</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>0. If an open item is entered in the dunning run and more</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.VERTG_KK&gt;days in arrears&lt;/&gt; than defined in the next highest</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning level have pased since the &lt;DS:DE.FAEDN_KK&gt;due date&lt;/&gt;, the item</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>is assigned to this dunning level. If the item remains open, it retains</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>this dunning level until a later dunning run brings it to the next</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>highest dunning level, if the days of arrears and the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.RHYTH_KK&gt;dunning frequency&lt;/&gt; permit this.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The dunning levels for each dunning procedure must start with 1 and must</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>be numbered sequentially.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MAHNS_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0015</VERSION>
+      <TXTLINES>00018</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MAHNS_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00015</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Especifica el status en una de las varias reclamaciones existentes en un</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>proceso. Los niveles de reclamación se asignan tanto a reclamaciones</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>como a créditos individuales de una reclamación. Las actividades de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación llevadas a cabo por la ejecución de reclamación se</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>determinan esencialmente a partir de los niveles de reclamación de la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Las partidas que todavía no han sido reclamadas no tienen niveles de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación, es decir, forman el nivel de reclamación 0. Si se crea una</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partida abierta en la ejecución de reclamaciones y desde la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.FAEDN_KK&gt;fecha de vencimiento&lt;/&gt; han pasado más días de demora de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>los indicados en el nivel de reclamación inmediatamente superior, la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partida se asignará a ese nivel de reclamación. Si la partida permanece</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>abierta, se conserva allí hasta que, si los días de demora y el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.RHYTH_KK&gt;ritmo de reclamación&lt;/&gt; lo permiten, una ejecución de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación posterior la traslada al nivel de reclamación inmediatamente</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>superior.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Los niveles de reclamación deben empezar con 1 para cada procedimiento</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de reclamación y deben numerarse secuencialmente.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

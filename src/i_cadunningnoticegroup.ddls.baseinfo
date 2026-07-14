@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047F"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGNOTICEGROUPTEXT"
+    ]
+  }
+}

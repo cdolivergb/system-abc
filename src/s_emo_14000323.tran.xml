@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>S_EMO_14000323</TCODE>
+    <PGMNA>SAPLS_CUS_IMG_ACTIVITY</PGMNA>
+    <DYPNO>0200</DYPNO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>S_EMO_14000323</TCODE>
+    <S_WEBGUI>1</S_WEBGUI>
+    <S_WIN32>X</S_WIN32>
+    <S_PLATIN>X</S_PLATIN>
+   </TSTCC>
+   <HEAD>
+    <NAME>S_EMO_14000323</NAME>
+    <TYPE>TR</TYPE>
+    <DISPLAY_NAME>S_EMO_14000323</DISPLAY_NAME>
+    <CTYPE>T</CTYPE>
+   </HEAD>
+   <USOBX>
+    <USOBX>
+     <NAME>S_EMO_14000323</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <OKFLAG>Y</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>S_EMO_14000323</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TCODE</OBJECT>
+     <OKFLAG>X</OKFLAG>
+    </USOBX>
+   </USOBX>
+   <USOBT>
+    <USOBT>
+     <NAME>S_EMO_14000323</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>ACTVT</FIELD>
+    </USOBT>
+    <USOBT>
+     <NAME>S_EMO_14000323</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>TABLE</FIELD>
+     <LOW>V_TFKPKDUNC</LOW>
+    </USOBT>
+   </USOBT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

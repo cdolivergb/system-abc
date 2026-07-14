@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MDRKD_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>DATUM</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Execution Date of Dunning Notice</DDTEXT>
+    <REPTEXT>Print Date</REPTEXT>
+    <SCRTEXT_S>Print Date</SCRTEXT_S>
+    <SCRTEXT_M>Print Date</SCRTEXT_M>
+    <SCRTEXT_L>Print Date</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>DUNN_PRINT_DATE</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Ausführungsdatum der Mahnung</DDTEXT>
+     <REPTEXT>Druckdatum</REPTEXT>
+     <SCRTEXT_S>Druckdatum</SCRTEXT_S>
+     <SCRTEXT_M>Druckdatum</SCRTEXT_M>
+     <SCRTEXT_L>Druckdatum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Fecha de ejecución de la reclamación</DDTEXT>
+     <REPTEXT>Fe.impres.</REPTEXT>
+     <SCRTEXT_S>Fe.impres.</SCRTEXT_S>
+     <SCRTEXT_M>Fecha impresión</SCRTEXT_M>
+     <SCRTEXT_L>Fecha de impresión</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKD_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00011</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Definition&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Datum, an dem die Mahnaktivitäten ausgeführt wurden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Mahnaktivitätenlauf füllt dieses Feld im Mahnkopf mit dem</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Systemdatum. Dadurch wird der Mahnvorschlag zur Mahnhistorie.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Solange das Datum &lt;DS:GLOS.Initialwert&gt;initial&lt;/&gt; ist, ist die Mahnung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>noch nicht ausgeführt. Sie können dann einen Mahnaktivitätenlauf</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>starten, der den betreffenden Mahnkopf selektiert, falls er nicht</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>storniert wurde.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Wenn Ihre Mahnaktivität einen Korrespondenzcontainer erzeugt, den Sie</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>in einem separaten Drucklauf drucken, beachten Sie, dass das</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Druckdatum im Mahnkopf bereits vor Ausführung des Drucklaufes gesetzt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ist.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKD_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <TXTLINES>00009</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Definition&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Date on which the dunning activities were executed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The dunning activity enters the system date in this field in the dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>header. The dunning proposal thus becomes the dunning history.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>As long as the print date is &lt;DS:GLOS.initial_value&gt;blank&lt;/&gt;, dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>has not been carried out. You can then start a dunning activity run that</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>selects the dunning header concerned, provided it has not been reversed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>If your dunning activity creates a correspondence container that you</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>print in a separate print run, make sure that the print date in the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning header is set before you execute the print run.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKD_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;Definition&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Fecha en la que se ejecutaron las actividades de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>La ejecución de las actividades de reclamación completa este campo de la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>cabecera de reclamación con la fecha del sistema. De esta forma, la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>propuesta de reclamacion pasará al historial de reclamaciones.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Si la fecha de impresión es inicial significa que la reclamación todavía</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>no se ha ejecutado. Puede iniciar una ejecución de actividades de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>reclamación que seleccione las cabecera de reclamación afectada en caso</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de que no se haya anulado.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Si su actividad de reclamación crea un contenedor de correspondencia que</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>se imprima en una ejecución de impresión separada, tenga en cuenta que</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>la fecha de impresión de la cabecera de reclamación ya está fijada antes</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de la ejecución de la impresión.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

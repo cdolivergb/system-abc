@@ -1,0 +1,260 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>DALIN_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>XFELD</DOMNAME>
+    <HEADLEN>18</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Item Created by Dunning Activity Run</DDTEXT>
+    <REPTEXT>Created by Dun.Act</REPTEXT>
+    <SCRTEXT_S>Dunn. Acty</SCRTEXT_S>
+    <SCRTEXT_M>Dunning Activy</SCRTEXT_M>
+    <SCRTEXT_L>Created by Dunn.Acty</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Durch Mahnaktivitätenlauf erzeugte Mahnzeile</DDTEXT>
+     <REPTEXT>Durch Mahnaktiv.</REPTEXT>
+     <SCRTEXT_S>Mahnaktiv.</SCRTEXT_S>
+     <SCRTEXT_M>Durch M.aktiv.</SCRTEXT_M>
+     <SCRTEXT_L>Durch Mahnaktiv.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Línea reclamación creada p/ejecución actividades reclamación</DDTEXT>
+     <REPTEXT>Med.ejec.act.recl.</REPTEXT>
+     <SCRTEXT_S>ActivRecl</SCRTEXT_S>
+     <SCRTEXT_M>Med.activ.recl.</SCRTEXT_M>
+     <SCRTEXT_L>Med.ejec.activ.recl.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DALIN_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0003</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00008</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DALIN_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Diese Mahnzeile wurde durch den Mahnaktivitätenlauf erzeugt. Sie trägt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>nicht zum Mahnsaldo bei.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Posten ist ein Zins- oder Gebührenbeleg, der durch denselben</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnaktivitätenlauf gebucht und anschließend in die Mahnhistorie</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>aufgenommen wurde.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Zins- und Gebührenbelege werden durch den erzeugenden</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnaktivitätenlauf gemahnt, wenn das Kennzeichen &lt;LS&gt;Neue Belege sofort</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>mahnen&lt;/&gt; (&lt;LS&gt;NEWDC_KK&lt;/&gt;) im Customizing zur Mahnstufe gesetzt ist.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DALIN_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0003</VERSION>
+      <TXTLINES>00008</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DALIN_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>/*</TDFORMAT>
+       <TDLINE>trados = docu -&gt; fi -&gt; fica</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This dunning item was created by the dunning activity run. It does not</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contribute to the dunning balance.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The item is an interest or charges document that was posted by the same</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning activity run and then included in the dunning history.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The dunning activity run that creates the interest and charges document</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>duns them if the &lt;LS&gt;Dun New Documents Immediately (NEWDC_KK)&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>indicator is set in the Customizing for the dunning level.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DALIN_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0003</VERSION>
+      <TXTLINES>00009</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DALIN_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00003</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Esta posición de reclamación ha sido creada por la ejecución de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>actividades de reclamación. No contribuye al saldo de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>La partida es un documentos de intereses o gastos que ha sido</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contabilizado por la misma ejecución de actividades de reclamación y</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>transferida a continuación al historial de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Los documentos de intereses y gastos se reclaman mediante la ejecución</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de actividades de reclamación que los ha creado, si se ha fijado el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>indicador &lt;LS&gt;Reclamar inmediatamente nuevos documentos&lt;/&gt; (&lt;LS&gt;NEWDC_KK</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt;) en el Customizing del nivel de reclamación..</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

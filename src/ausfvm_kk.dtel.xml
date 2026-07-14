@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>AUSFVM_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>AUSFVM_KK</DOMNAME>
+    <HEADLEN>02</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Execution Variant of Dunning Proposal Run</DDTEXT>
+    <REPTEXT>Ex</REPTEXT>
+    <SCRTEXT_S>Exec.Var.</SCRTEXT_S>
+    <SCRTEXT_M>Exec.Variant</SCRTEXT_M>
+    <SCRTEXT_L>Execution Variant</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Ausführungsvariante des Mahnvorschlagslaufs</DDTEXT>
+     <REPTEXT>AV</REPTEXT>
+     <SCRTEXT_S>Ausf.Var.</SCRTEXT_S>
+     <SCRTEXT_M>Ausf.Variante</SCRTEXT_M>
+     <SCRTEXT_L>Ausführungsvariante</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Variante ejecución de ejecución de propuestas de reclamación</DDTEXT>
+     <REPTEXT>VE</REPTEXT>
+     <SCRTEXT_S>Var.ejec.</SCRTEXT_S>
+     <SCRTEXT_M>Variante ejec.</SCRTEXT_M>
+     <SCRTEXT_L>Variante ejecución</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>AUSFVM_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>AUSFVM_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Mittels einer Ausführungsvariante können Sie den Mahnvorschlag aufgrund</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>beliebiger unternehmensspezifischer Kriterien nachbearbeiten.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Die Ausführungsvariante wird mit der Struktur &lt;LS&gt;PARA_0300&lt;/&gt; an den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zeitpunkt 300 (Mahnvorschlag nachbearbeiten) übergeben.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Auch in den Zeitpunkten 301, 302, 303, 304, 306, 307, 309 und 311 können</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Sie auf die Ausführungsvariante programmieren.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>AUSFVM_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>AUSFVM_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>/*</TDFORMAT>
+       <TDLINE>trados = docu -&gt; fi -&gt; fica</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Using a run variant, you can postprocess the dunning proposal on the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>basis of any company-specific criteria.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The run variant is transferred to event 300 (postprocess dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>proposal) with structure &lt;LS&gt;PARA_0300&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You can also program run variants in events 301, 302, 303, 304, 306,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>307, 309, and 311.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>AUSFVM_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>AUSFVM_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Mediante una variante de ejecución puede tratar posteriormente la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>propuesta de reclamación sobre la base de criterios empresariales</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>específicos.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>La variante de ejecución se transfiere con la estructura &lt;LS&gt;PARA_0300</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt; al evento 300 (tratamiento posterior de la propuesta de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación). También puede programar la variante de ejecución en los</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>eventos 301, 302, 303, 304, 306, 307, 309 y 311</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

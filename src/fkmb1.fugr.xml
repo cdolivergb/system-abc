@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>FI-CA Dunning: Activity Run</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LFKMB1TOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLFKMB1</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>FKK_SET_OPSTA_FROM_FKKMAZE</FUNCNAME>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_FKKMAKO</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <REFERENCE>X</REFERENCE>
+       <TYP>FKKMAKO</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>I_WITHOUT_UPDATE</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>XFELD</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>XT_FKKMAZE</PARAMETER>
+       <DBSTRUCT>FKKMAZE</DBSTRUCT>
+      </RSTBL>
+      <RSTBL>
+       <PARAMETER>XT_FKKCL</PARAMETER>
+       <DBSTRUCT>FKKCL</DBSTRUCT>
+       <OPTIONAL>X</OPTIONAL>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_FKKMAKO</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Dunning History Header</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>I_WITHOUT_UPDATE</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>XT_FKKMAZE</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>XT_FKKCL</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Clearing Items for Document in Contract Accounts Receivable and Payable</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+   <I18N_TPOOL>
+    <item>
+     <LANGUAGE>D</LANGUAGE>
+     <TEXTPOOL>
+      <item>
+       <ID>R</ID>
+       <ENTRY>FI-CA Mahnen: Aktivitätenlauf</ENTRY>
+       <LENGTH>29</LENGTH>
+      </item>
+     </TEXTPOOL>
+    </item>
+    <item>
+     <LANGUAGE>S</LANGUAGE>
+     <TEXTPOOL>
+      <item>
+       <ID>R</ID>
+       <ENTRY>FI-CA Reclamación: Ejecución de actividades</ENTRY>
+       <LENGTH>43</LENGTH>
+      </item>
+     </TEXTPOOL>
+    </item>
+   </I18N_TPOOL>
+  </asx:values>
+ </asx:abap>
+</abapGit>

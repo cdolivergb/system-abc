@@ -1,0 +1,10 @@
+@EndUserText.label: 'Role for I_CADunningHeader'
+@MappingRole: true
+define role I_CADunningHeader {
+  grant select on I_CADunningHeader
+     where ( )                                         = aspect pfcg_auth ( F_KKDU, FBTCH = '03' )
+       and ( CAStandardCompanyCode )                   = aspect pfcg_auth ( F_KKKO_BUK, BUKRS, ACTVT = '03' )
+       and ( BusinessArea )                           ?= aspect pfcg_auth ( F_KKKO_GSB, GSBER, ACTVT = '03' )
+       and ( _CAPartner.CAAuthorizationGroup )        ?= aspect pfcg_auth ( F_KKKO_BEG, BRGRU, ACTVT = '03' )
+       and ( _ProviderContract.CAAuthorizationGroup ) ?= aspect pfcg_auth ( F_KKVTD_BG, BEGRU, ACTVT = '03' );
+}

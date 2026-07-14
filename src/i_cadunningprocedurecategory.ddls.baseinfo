@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047J"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGPROCEDURECATEGORYT"
+    ]
+  }
+}

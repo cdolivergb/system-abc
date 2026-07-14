@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MLAUFD_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>DATUM</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Date ID</DDTEXT>
+    <REPTEXT>Dun. Date</REPTEXT>
+    <SCRTEXT_S>Dun. Date</SCRTEXT_S>
+    <SCRTEXT_M>Dunning Date ID</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Date ID</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>DUNN_RUN_DATE</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahndatumskennung</DDTEXT>
+     <REPTEXT>Mahndatum</REPTEXT>
+     <SCRTEXT_S>Mahndatum</SCRTEXT_S>
+     <SCRTEXT_M>Mahndatumsken.</SCRTEXT_M>
+     <SCRTEXT_L>Mahndatumskennung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Identificación fecha reclamación</DDTEXT>
+     <REPTEXT>Fe.recl.</REPTEXT>
+     <SCRTEXT_S>Fe.recl.</SCRTEXT_S>
+     <SCRTEXT_M>ID fecha recl.</SCRTEXT_M>
+     <SCRTEXT_L>ID fecha reclamación</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MLAUFD_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0016</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MLAUFD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00016</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Datum eines Programmlaufs</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Wenn einige Kunden auf eine Saldenmitteilung nicht antworten, können Sie</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>zu dem Lauf, mit dem die Saldenmitteilungen  erzeugt wurden, einen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnlauf starten, der den Versand der Saldenmitteilungen erneut anstößt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Dazu müssen Sie in der Transaktion &lt;LS&gt;FPBN&lt;/&gt; eine Selektion der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Vertragskonten anlegen und anschließend den Korrespondenzlauf nur für</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>diese Selektion der Vertragskonten ausführen (Transaktion &lt;LS&gt;FPCO0026</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt;). Beim Druck werden Laufdatum und Lauf-ID des Mahnlaufes zu den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Ursprungsposten in der Tabelle der erzeugten Saldenmitteilungen (&lt;LS&gt;FPB</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>N&lt;/&gt;) eingetragen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Das Ausführungsdatum bildet gemeinsam mit der zusätzlichen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Identifikation einen Schlüssel zur Identifizierung des Programmlaufs.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MLAUFD_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0016</VERSION>
+      <TXTLINES>00013</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MLAUFD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00016</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>/*</TDFORMAT>
+       <TDLINE>trados = fi</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Date of program run.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>If some customers have not replied to a balance notification, you can</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>start a dunning run for the run with which the balance notifications</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>were created. This dunning run triggers the sending of the balance</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>notifications again. To do this, you have to create a selection of</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contract accounts in transaction &lt;LS&gt;FPBN&lt;/&gt; and perform a</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>correspondence run for this selection of contract accounts only</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(transaction &lt;LS&gt;FPCO0026&lt;/&gt;). On printing, the run date and run ID of</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the dunning run for the original items is entered in the table of the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>balance notifications created (&lt;LS&gt;FPBN&lt;/&gt;).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Together with the additional ID, the run date forms a key for</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>identifying the program run.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MLAUFD_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0016</VERSION>
+      <TXTLINES>00013</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MLAUFD_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00016</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Fecha de una ejecución de programa</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Si hay clientes que no responden a una notificación de saldos, se puede</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>iniciar una ejecución de reclamación para la ejecución con la que se han</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>creado las notificaciones de saldos que vuelve a enviar las</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>notificaciones de saldos. Para ello, en la transacción &lt;LS&gt;FPBN&lt;/&gt; se</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>debe crear una selección de cuentas contrato y ejecutar la ejecución de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>correspondencia sólo para dicha selección de cuentas contrato</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(transacción &lt;LS&gt;FPCO0026&lt;/&gt;). Al imprimir, se introducirá la fecha de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ejecución y el ID de ejecución de la ejecución de reclamación de las</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partidas originales en la tabla de las notificaciones de saldos creadas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(&lt;LS&gt;FPBN&lt;/&gt;).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>La fecha de ejecución constituye, junto con la identificación adicional,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>una clave para la identificación de la ejecución de programa.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

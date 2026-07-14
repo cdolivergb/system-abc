@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SUSO" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TOBJ>
+    <OBJCT>F_KKDUTL</OBJCT>
+    <FIEL1>ACTVT</FIEL1>
+    <FIEL2>BUKRS</FIEL2>
+    <OCLSS>FI</OCLSS>
+    <CONVERSION>X</CONVERSION>
+   </TOBJ>
+   <TOBJT>
+    <LANGU>E</LANGU>
+    <OBJECT>F_KKDUTL</OBJECT>
+    <TTEXT>FI-CA Dunning: Telephone List</TTEXT>
+   </TOBJT>
+   <TOBJVORFLG>
+    <OBJCT>F_KKDUTL</OBJCT>
+    <FLAG1>X</FLAG1>
+   </TOBJVORFLG>
+   <TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>01</ACTVT>
+    </TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>02</ACTVT>
+    </TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>03</ACTVT>
+    </TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>06</ACTVT>
+    </TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>61</ACTVT>
+    </TACTZ>
+    <TACTZ>
+     <BROBJ>F_KKDUTL</BROBJ>
+     <ACTVT>A3</ACTVT>
+    </TACTZ>
+   </TACTZ>
+   <TOBJVORDAT>
+    <TOBJVORDAT>
+     <OBJCT>F_KKDUTL</OBJCT>
+     <RELEASE>46C</RELEASE>
+     <LFDNR>000</LFDNR>
+     <FIELD>ACTVT</FIELD>
+     <LOW>01</LOW>
+    </TOBJVORDAT>
+    <TOBJVORDAT>
+     <OBJCT>F_KKDUTL</OBJCT>
+     <RELEASE>46C</RELEASE>
+     <LFDNR>000</LFDNR>
+     <FIELD>ACTVT</FIELD>
+     <LOW>03</LOW>
+    </TOBJVORDAT>
+    <TOBJVORDAT>
+     <OBJCT>F_KKDUTL</OBJCT>
+     <RELEASE>46C</RELEASE>
+     <LFDNR>000</LFDNR>
+     <FIELD>ACTVT</FIELD>
+     <LOW>06</LOW>
+    </TOBJVORDAT>
+    <TOBJVORDAT>
+     <OBJCT>F_KKDUTL</OBJCT>
+     <RELEASE>46C</RELEASE>
+     <LFDNR>000</LFDNR>
+     <FIELD>ACTVT</FIELD>
+     <LOW>A3</LOW>
+    </TOBJVORDAT>
+   </TOBJVORDAT>
+   <TOBJVOR>
+    <TOBJVOR>
+     <OBJCT>F_KKDUTL</OBJCT>
+     <RELEASE>46C</RELEASE>
+     <MODIFIER>SAP</MODIFIER>
+     <MODDATE>2002-05-07</MODDATE>
+     <MODTIME>18:59:32</MODTIME>
+    </TOBJVOR>
+   </TOBJVOR>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>UO</ID>
+      <OBJECT>F_KKDUTL</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>F_KKDUTL</TDNAME>
+      <TDID>UO</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Im Vertragskontokorrent können Sie Geschäftspartner, die gemahnt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>wurden, mittels einer Mahnaktivität in eine Telefonliste eintragen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Diese Liste arbeiten Sachbearbeiter anschließend ab, indem Sie die</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>betreffenden Geschäftspartner anrufen. Das vorliegende</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Berechtigungsobjekt sichert die Verwaltung dieser Liste.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FIELDS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Das Feld ACTVT entspricht den verschiedenen Verarbeitungsschritten.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>01 Hinzufügen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>02 Ändern</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>03 Anzeigen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>06 Löschen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>61 Exportieren (= Überleiten zum Call Center)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>A3 Status ändern</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>UO</ID>
+      <OBJECT>F_KKDUTL</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>F_KKDUTL</TDNAME>
+      <TDID>UO</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>In Contract Accounts Receivable and Payable, you can enter business</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partners that have been dunned in a telephone list using a dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>activity. Clerks then process this list by calling the business partner</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>concerned. This authorization object stores the management of this</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>list.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FIELDS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Field ACTVT corresponds to the different processing steps.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>01 Add</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>02 Change</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>03 Display</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>06 Delete</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>61 Export (= transfer to Call Center)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>A3 Change status</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>UO</ID>
+      <OBJECT>F_KKDUTL</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0007</VERSION>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>F_KKDUTL</TDNAME>
+      <TDID>UO</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00007</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>En la cuenta corriente contractual pueden introducirse interlocutores</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>comerciales reclamados en una lista de teléfonos mediante una actividad</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de reclamación. A continuación, los responsables tratarán esta lista</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>llamando a los interlocutores comerciales correspondientes. El objeto de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>autorización graba la gestión de esta lista.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;FIELDS&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El campo ACTVT corresponde a las diferentes etapas de procesamiento.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>01 Insertar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>02 Modificar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>03 Visualizar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>06 Borrar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>61 Exportar (= transferir a Call Center)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>A3 Modificar status</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

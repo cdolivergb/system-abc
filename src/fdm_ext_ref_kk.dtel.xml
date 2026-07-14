@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>FDM_EXT_REF_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CHAR32</DOMNAME>
+    <HEADLEN>16</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>13</SCRLEN2>
+    <SCRLEN3>16</SCRLEN3>
+    <DDTEXT>External Reference</DDTEXT>
+    <REPTEXT>External Refer.</REPTEXT>
+    <SCRTEXT_S>Reference</SCRTEXT_S>
+    <SCRTEXT_M>External Ref.</SCRTEXT_M>
+    <SCRTEXT_L>External Refer.</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Externe Referenz</DDTEXT>
+     <REPTEXT>Externe Referenz</REPTEXT>
+     <SCRTEXT_S>Referenz</SCRTEXT_S>
+     <SCRTEXT_M>Ext. Referenz</SCRTEXT_M>
+     <SCRTEXT_L>Externe Referenz</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Referencia externa</DDTEXT>
+     <REPTEXT>Referencia ext.</REPTEXT>
+     <SCRTEXT_S>Referencia</SCRTEXT_S>
+     <SCRTEXT_M>Ref.ext.</SCRTEXT_M>
+     <SCRTEXT_L>Referencia ext.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

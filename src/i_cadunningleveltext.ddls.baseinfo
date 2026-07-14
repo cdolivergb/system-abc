@@ -1,0 +1,11 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047BT"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGPROCEDURE",
+      "I_LANGUAGE"
+    ]
+  }
+}

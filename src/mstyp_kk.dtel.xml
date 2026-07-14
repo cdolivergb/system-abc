@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MSTYP_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MSTYP_KK</DOMNAME>
+    <HEADLEN>02</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Level Category</DDTEXT>
+    <REPTEXT>Ty</REPTEXT>
+    <SCRTEXT_S>Level Cat.</SCRTEXT_S>
+    <SCRTEXT_M>Dunn.Level Cat.</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Level Cat.</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>DUNN_LEVEL_TYPE</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnstufentyp</DDTEXT>
+     <REPTEXT>ST</REPTEXT>
+     <SCRTEXT_S>Stufentyp</SCRTEXT_S>
+     <SCRTEXT_M>Mahnstufentyp</SCRTEXT_M>
+     <SCRTEXT_L>Mahnstufentyp</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tipo niv.reclam.</DDTEXT>
+     <REPTEXT>TR</REPTEXT>
+     <SCRTEXT_S>Tp.nivel</SCRTEXT_S>
+     <SCRTEXT_M>Tp.niv.reclam.</SCRTEXT_M>
+     <SCRTEXT_L>Tipo niv.reclam.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MSTYP_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MSTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Legt die Art der Mahnung zu einer Mahnstufe fest (z.B.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zahlungserinnerung oder qualifizierte Mahnung).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Mahnstufentyp wird lediglich von der Branchenkomponente</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;LS&gt;Versicherung&lt;/&gt; im Mahnen nach Mahnverfahren für Versicherungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>genutzt und steuert in bestimmten Fällen (z.B. Klage, Leistungsfreiheit)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>den aktuellen Status eines laufenden Mahnverfahrens.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MSTYP_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <TXTLINES>00006</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MSTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Determines the type of dunning for a dunning level, for example payment</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reminder or qualified dunning.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The dunning level type is only used by the industry solution &lt;LS&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>Insurance&lt;/&gt;  in dunning by dunning procedure, and in certain cases</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(legal proceedings, right of insurer to deny claims or benefits),</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>controls the current status of a dunning procedure.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MSTYP_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0012</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MSTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00012</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Especifica la clase de reclamación relativa a un nivel de reclamación</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(por ejemplo, recordatorio de pago o reclamación cualificada).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El tipo de nivel de reclamación sólo es utilizado por el componente</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>empresarial &lt;LS&gt;Seguro&lt;/&gt; en reclamaciones según el procedimiento de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación para seguros; en determinados casos (por ejemplo, demanda</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>judicial, exención de cumplir las prestaciones) controla el status</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>actual de un procedimiento de reclamación en curso.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

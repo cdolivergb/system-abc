@@ -1,0 +1,14 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047B"
+    ],
+    "ASSOCIATED": [
+      "I_CACHARGESSCHEMA",
+      "I_CADUNNINGLEVELCATEGORY",
+      "I_CADUNNINGLEVELTEXT",
+      "I_CADUNNINGPROCEDURE",
+      "I_CAINTERESTCODE"
+    ]
+  }
+}

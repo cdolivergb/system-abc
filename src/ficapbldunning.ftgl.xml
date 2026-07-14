@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FTGL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <FTGL>
+    <HEADER>
+     <FEATURE_ID>FICAPBLDUNNING</FEATURE_ID>
+     <VERSION>A</VERSION>
+     <RELEASE_STATUS>R</RELEASE_STATUS>
+    </HEADER>
+    <TEXT>
+     <SPRAS>E</SPRAS>
+     <FEATURE_ID>FICAPBLDUNNING</FEATURE_ID>
+     <VERSION>A</VERSION>
+     <TEXT>Managed using Feature Toggle Management Cockpit (FMC)</TEXT>
+    </TEXT>
+   </FTGL>
+  </asx:values>
+ </asx:abap>
+</abapGit>

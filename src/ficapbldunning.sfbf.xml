@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SFBF" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <HEADER>
+    <BFUNCTION>FICAPBLDUNNING</BFUNCTION>
+    <TYPE>F</TYPE>
+    <S4H_OP_STATE>5</S4H_OP_STATE>
+    <S4H_PC_STATE>5</S4H_PC_STATE>
+   </HEADER>
+   <ASSIGNED_SWITCHES>
+    <SFW_SWBF_OUTTAB_LINE>
+     <BFUNCTION>FICAPBLDUNNING</BFUNCTION>
+     <SWITCH_ID>FICAPBLDUNNING</SWITCH_ID>
+     <SWITCHTYPE>A</SWITCHTYPE>
+     <OWNER>W</OWNER>
+     <TEXT_COMMENT>Assignment is defined in the switch</TEXT_COMMENT>
+     <CELLTAB>
+      <LVC_S_STYL>
+       <STYLE>EBA=</STYLE>
+      </LVC_S_STYL>
+     </CELLTAB>
+    </SFW_SWBF_OUTTAB_LINE>
+   </ASSIGNED_SWITCHES>
+  </asx:values>
+ </asx:abap>
+</abapGit>

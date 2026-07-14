@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_AVAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AVAS>
+    <HEADER>
+     <GUID>0894EF4576511EE894BD7CB00F6734EA</GUID>
+     <ATTRIBUTE>RELEASE_STATE</ATTRIBUTE>
+     <OBJECT>
+      <TROBJTYPE>DDLS</TROBJTYPE>
+      <SOBJ_NAME>I_CADUNNINGPROCEDURECATEGORYT</SOBJ_NAME>
+      <OBJECT_TYPE>CDS_STOB</OBJECT_TYPE>
+      <SUB_KEY>I_CADUNNINGPROCEDURECATEGORYT</SUB_KEY>
+     </OBJECT>
+    </HEADER>
+    <VALUES>
+     <CLS_VALUE_ASSIGNMENT>
+      <VALUE>2</VALUE>
+      <ICON>@5Y@</ICON>
+     </CLS_VALUE_ASSIGNMENT>
+     <CLS_VALUE_ASSIGNMENT>
+      <VALUE>3</VALUE>
+      <ICON>@5Y@</ICON>
+     </CLS_VALUE_ASSIGNMENT>
+    </VALUES>
+   </AVAS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

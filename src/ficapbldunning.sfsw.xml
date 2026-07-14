@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SFSW" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <HEADER>
+    <SWITCH_ID>FICAPBLDUNNING</SWITCH_ID>
+    <X_DDIC>F</X_DDIC>
+   </HEADER>
+   <PARENT_BF>
+    <SFW_BF_SW_OUTTAB_LINE>
+     <SWITCH_ID>FICAPBLDUNNING</SWITCH_ID>
+     <VERSION>A</VERSION>
+     <BFUNCTION>FICAPBLDUNNING</BFUNCTION>
+    </SFW_BF_SW_OUTTAB_LINE>
+   </PARENT_BF>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MSPOP_DAYS_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>INT4</DOMNAME>
+    <HEADLEN>36</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>18</SCRLEN2>
+    <SCRLEN3>36</SCRLEN3>
+    <DDTEXT>Item dunning lock: days</DDTEXT>
+    <REPTEXT>Item dunning lock: days</REPTEXT>
+    <SCRTEXT_S>Item lock</SCRTEXT_S>
+    <SCRTEXT_M>Item dun lock:days</SCRTEXT_M>
+    <SCRTEXT_L>Item dunning lock: days</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnsperre Posten: Dauer in Tagen</DDTEXT>
+     <REPTEXT>Dauer der Mahnsperre Posten in Tagen</REPTEXT>
+     <SCRTEXT_S>Dauer MSp.</SCRTEXT_S>
+     <SCRTEXT_M>Dauer Mahnsp. Tage</SCRTEXT_M>
+     <SCRTEXT_L>Dauer der Mahnsperre Posten in Tagen</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Bloqueo de reclamación partidas: Duración en días</DDTEXT>
+     <REPTEXT>Duración bloqueo reclamación en días</REPTEXT>
+     <SCRTEXT_S>DurBloqRec</SCRTEXT_S>
+     <SCRTEXT_M>Dur.bloq.recl.días</SCRTEXT_M>
+     <SCRTEXT_L>Duración bloqueo reclamación en días</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

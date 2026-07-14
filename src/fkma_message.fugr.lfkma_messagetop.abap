@@ -1,0 +1,2 @@
+FUNCTION-POOL FKMA_MESSAGE.                 "MESSAGE-ID ..
+

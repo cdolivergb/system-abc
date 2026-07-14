@@ -1,0 +1,6 @@
+@EndUserText.label: 'Rolle für I_CADunningException'
+@MappingRole: true
+define role I_CADunningException {
+  grant select on I_CADunningException
+     where ( ) =  aspect pfcg_auth ( F_KKDU, FBTCH = '03' );
+}

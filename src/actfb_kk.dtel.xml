@@ -1,0 +1,949 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ACTFB_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>FUNCNAME</DOMNAME>
+    <HEADLEN>20</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Function Module for Activity</DDTEXT>
+    <REPTEXT>Function Module</REPTEXT>
+    <SCRTEXT_S>Func. Mod.</SCRTEXT_S>
+    <SCRTEXT_M>Function module</SCRTEXT_M>
+    <SCRTEXT_L>Function Module</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Funktionsbaustein zur Aktivität</DDTEXT>
+     <REPTEXT>Funktionsbaustein</REPTEXT>
+     <SCRTEXT_S>FnktBaust.</SCRTEXT_S>
+     <SCRTEXT_M>Funktionsbaust.</SCRTEXT_M>
+     <SCRTEXT_L>Funktionsbaustein</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Módulo de funciones para actividad</DDTEXT>
+     <REPTEXT>Módulo funciones</REPTEXT>
+     <SCRTEXT_S>Mód.func.</SCRTEXT_S>
+     <SCRTEXT_M>Módulo func.</SCRTEXT_M>
+     <SCRTEXT_L>Módulo funciones</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTFB_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0042</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00076</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTFB_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00042</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der zur &lt;DS:DE.ACKEY_KK&gt;Mahnaktivität&lt;/&gt; hinterlegte Funktionsbaustein</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>führt die Mahnaktivität aus. Alle Funktionsbausteine, die Sie hier</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>eintragen, müssen die gleiche Schnittstelle aufweisen wie der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbaustein &lt;LS&gt;FKK_SAMPLE_0350_CCC&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Die von SAP ausgelieferten Funktionsbausteine, die Sie als Mahnaktivität</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>verwenden können, enthalten die Zeichenkette &apos;_0350&apos; und beginnen mit</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&apos;FKK_&apos; oder dem branchenspezifischen Kürzel. Unten sind einige</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbausteine aufgelistet.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Hinweis&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Bei der Stornierung einer Mahnung sollen in der Regel auch alle</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnaktivitäten zurückgenommen werden. Zu vielen Mahnaktivitäten gibt es</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>daher einen Stornofunktionsbaustein, den Sie zum Zeitpunkt 0395</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>hinterlegen müssen. Lesen Sie dazu die Dokumentation der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbausteine zu den Mahnaktivitäten.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_COLL_AGENCY_RELEASE_0350&gt;FKK_COLL_AGENCY_RELEASE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein gibt gemahnte Forderungen zur Abgabe an ein</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Inkassobüro frei.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Verwenden Sie diese Aktivität nur, wenn Positionen an ein Inkassobüro</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>abgegeben werden sollen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP2&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_0350_WLI_CREATE_AND_CLOSE&gt;FKK_0350_WLI_CREATE_AND_CLOSE&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein legt ein Workitem an.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP4&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_SAMPLE_0350_GET_DRS&gt;FKK_SAMPLE_0350_GET_DRS&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein initiiert die Abfrage von</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.DRSCORE_KK&gt;Inkasso-Scores&lt;/&gt; für Geschäftspartner.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_CREDIT_RATING_FREEZE_0350&gt;FKK_CREDIT_RATING_FREEZE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein schreibt die aktuelle Bonität eines</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Geschäftspartners fest. Dies bewirkt, dass sich die Bonität für diesen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Geschäftspartner nicht mehr zeitabhängig vermindert.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Die Freigabe der festgeschriebenen Bonität können Sie ausschließlich</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>manuell vornehmen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DISCOPROPOSAL_CREATE_0350&gt;FKK_DISCOPROPOSAL_CREATE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein generiert Sperranforderungen für die durch den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Kunden bezogenen Services, wenn der gemahnte Betrag den Betrag</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>übersteigt, den Sie in den Systemeinstellungen unter</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:SIMG._FICADC_TFKDISCOCTRL&gt;Sperrung und Entsperrung von Services</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>konfigurieren&lt;/&gt; als minimalen offenen Betrag definiert haben.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DUNNING_PBL_0350&gt;FKK_DUNNING_PBL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Wenn Sie SAP digital payments add-on einsetzen, erstellt der Baustein</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Zahlscheindaten für Zahlungslinks in Mahnschreiben.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_ISU_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PRINT_REMIND_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein druckt ein Anwendungsformular.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Verwenden Sie diese Aktivität nur für Testzwecke.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PR_CORR_CONT_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein erstellt einen Druckauftrag für den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Korrespondenzdruck. Der Formulardruck erfolgt mit dem</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Korrespondenz-Tool.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein legt einen Sperrbeleg an.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_INSTPL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein deaktiviert einen Ratenplan. Verwenden Sie den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbaustein nur für Mahnaktivitäten, die auch auf Ratenforderungen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>angewendet werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_LOAN_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein deaktiviert ein Darlehen. Verwenden Sie den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbaustein nur für Mahnaktivitäten, die auch auf Darlehen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>angewendet werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DEACT_INSTPL_FOR_INV_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein deaktiviert alle Ratenpläne von Vertragskonten,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>für die Posten in der Mahngruppe enthalten sind.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_CREATE_NEW_SEC_REQUE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein fordert eine neue Barsicherheit an.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_NEW_SEC_REQ_AFT_DISC_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein fordert eine neue Barsicherheit an, wenn es</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>innerhalb der letzten zwei Jahre zu einer Sperrung der Versorgung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>gekommen ist.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_IST_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;IST_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Der Funktionsbaustein erzeugt eine Sperrdatei mit den zu sperrenden</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Vertragskonten. Verwenden Sie den Baustein nur in Verbindung mit dem</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbaustein &lt;LS&gt;IST_DUNNING_FILE_TRANSMIT_0320&lt;/&gt;, der die</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>erzeugte Datei an das technische System überleitet.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTFB_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0042</VERSION>
+      <TXTLINES>00070</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTFB_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00042</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The function module defined for the &lt;DS:DE.ACKEY_KK&gt;dunning activity&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>executes the dunning activity. All function modules that you enter here</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>must have the same interface as function module &lt;LS&gt;FKK_SAMPLE_0350_CCC</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>The function modules delivered by SAP that you can use as dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>activity have the character string &apos;_0350&apos; and begin with &apos;FKK_&apos; or the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>industry-specific ID. Some function modules are listed below.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Note&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>When you reverse a dunning notice, you should usually reverse all</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning activities as well. For many dunning activities, there is</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>therefore a reversal function module that you must define for event</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>0395. For more information, see the documentation for the function</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>modules for the dunning activities.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_COLL_AGENCY_RELEASE_0350&gt;FKK_COLL_AGENCY_RELEASE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module releases dunned receivables for submission to a</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>collection agency.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Only use this activity if you want to submit items to a collection</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>agency.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP2&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_0350_WLI_CREATE_AND_CLOSE&gt;FKK_0350_WLI_CREATE_AND_CLOSE&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module creates a work item.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP4&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_SAMPLE_0350_GET_DRS&gt;FKK_SAMPLE_0350_GET_DRS&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module initiates the query of &lt;DS:DE.DRSCORE_KK&gt;debt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>recovery scores&lt;/&gt; for business partners.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_CREDIT_RATING_FREEZE_0350&gt;FKK_CREDIT_RATING_FREEZE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module updates the current creditworthiness of a business</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partner. This has the effect that the creditworthiness for this business</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partner is no longer reduced on a time basis.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>You can only release the fixed creditworthiness manually.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DISCOPROPOSAL_CREATE_0350&gt;FKK_DISCOPROPOSAL_CREATE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module generates disconnection requests for the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>customer-related services if the dunned amount exceeds the amount that</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>you defined as the minimum open amount in the system settings under</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:SIMG._FICADC_TFKDISCOCTRL&gt;Configure Disconnection and Reconnection</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>of Services&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DUNNING_PBL_0350&gt;FKK_DUNNING_PBL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>If you use SAP digital payments add-on, the module creates payment form</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>data for payment links in dunning notices.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_ISU_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PRINT_REMIND_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module prints an application form.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Only use this activity for test purposes.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PR_CORR_CONT_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module creates a print request for correspondence</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>printing. The form is printed with the correspondence tool.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module creates a block document.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_INSTPL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module deactivates an installment plan. Use it only for</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning activities that are also applied to installment receivables.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_LOAN_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>The function module deactivates a loan. Use it only for dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>activities that are also applied to loans.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DEACT_INSTPL_FOR_INV_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module deactivates all installment plans of contract</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>accounts for which the dunning group contains items.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_CREATE_NEW_SEC_REQUE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module requests a new cash security deposit.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_NEW_SEC_REQ_AFT_DISC_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module creates a new cash security deposit if the utility</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>has been locked within the last two years.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_IST_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;IST_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This function module creates a block file with the contract accounts to</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>be blocked. Only use the module in connection with the function module</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;LS&gt;IST_DUNNING_FILE_TRANSMIT_0320&lt;/&gt;. This module forwards the file</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>created to the technical system.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTFB_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0042</VERSION>
+      <TXTLINES>00077</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTFB_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00042</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El módulo de funciones almacenado para la &lt;DS:DE.ACKEY_KK&gt;Actividad de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación&lt;/&gt; ejecuta la actividad de reclamación. Todos los módulos de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>funciones que se introduzcan aquí deberán presentar la misma interfase</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>que el módulo de funciones &lt;LS&gt;FKK_SAMPLE_0350_CCC&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Los módulos de funciones suministrados por SAP, que se pueden utilizar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>como actividad de reclamación, contienen la cadena de caracteres &quot;_0350&quot;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>y empiezan por &quot;FKK_&quot; o por la abreviatura específica del sector. A</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>continuación se listan algunos módulos de funciones.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Nota&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Al anular una reclamación, por lo general también deben anularse todas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>las actividades de reclamación. Por esa razón, para muchas actividades</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de reclamación existe un módulo de funciones de anulación que se debe</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>almacenar en el evento 0395. Lea la documentación de los módulos de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>funciones para las actividades de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_COLL_AGENCY_RELEASE_0350&gt;FKK_COLL_AGENCY_RELEASE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones libera los créditos reclamados para presentarlos</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>a una oficina de cobro.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Utilice esta actividad sólo si deben emitirse posiciones a una oficina</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de cobro.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP2&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_0350_WLI_CREATE_AND_CLOSE&gt;FKK_0350_WLI_CREATE_AND_CLOSE&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones crea un work item.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>IF &amp;[SWITCH]FICA_EHP4&amp; = &apos;X&apos;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_SAMPLE_0350_GET_DRS&gt;FKK_SAMPLE_0350_GET_DRS&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones inicia la consulta de &lt;DS:DE.DRSCORE_KK&gt;scores de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>cobro&lt;/&gt; para interlocutores comerciales.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>ENDIF.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_CREDIT_RATING_FREEZE_0350&gt;FKK_CREDIT_RATING_FREEZE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones fija la solvencia actual de un interlocutor</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>comercial. Esto significa que la solvencia para este interlocutor</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>comercial ya no se reduce en función del tiempo.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>La liberación de la solvencia actualizada solo la puede realizar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>manualmente.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DISCOPROPOSAL_CREATE_0350&gt;FKK_DISCOPROPOSAL_CREATE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones genera solicitudes de bloqueo para los servicios</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>adquiridos por el cliente cuando el importe reclamado supera el importe</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>definido como importe pendiente mínimo en las opciones del sistema bajo</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:SIMG._FICADC_TFKDISCOCTRL&gt;Configurar bloqueo y desbloqueo de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>servicios&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;DS:FU.FKK_DUNNING_PBL_0350&gt;FKK_DUNNING_PBL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Si utiliza el add-on de pagos digitales de SAP, el módulo crea datos del</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>formulario de pago para enlaces de pago en reclamaciones.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_ISU_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PRINT_REMIND_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones imprime un formulario de aplicación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Utilice esta actividad sólo para pruebas.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_PR_CORR_CONT_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones crea una orden de impresión para la impresión de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>la correspondencia. La impresión de formularios se efectúa con la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>herramienta de correspondencia.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones crea un documento de bloqueo.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_INSTPL_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones desactiva un plan de pago a plazos. Utilice el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>módulo de funciones sólo para las actividades de reclamación que también</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>se apliquen a créditos de pago a plazos.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DUNNING_DEACT_LOAN_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones desactiva un préstamo. Utilice el módulo de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>funciones sólo para las actividades de reclamación que también se</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>apliquen a préstamos.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_DEACT_INSTPL_FOR_INV_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones desactiva todos los planes de pago a plazos de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>cuentas contrato que tengan partidas en el grupo de reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_CREATE_NEW_SEC_REQUE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones solicita un nuevo depósito de garantía en</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>efectivo.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;ISU_NEW_SEC_REQ_AFT_DISC_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones solicitará un nuevo depósito de garantía en</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>efectivo, si en los dos últimos años se ha producido una desconexión de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>suministro.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>/:</TDFORMAT>
+       <TDLINE>INCLUDE FICA_IST_DE_HINWEIS OBJECT DOKU ID TX</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;IST_DUNNING_BLOCK_DEVICE_0350&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>El módulo de funciones crea un fichero de bloqueo con las cuentas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contrato a bloquear. Utilice el módulo sólo en relación con el módulo de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>funciones &lt;LS&gt;IST_DUNNING_FILE_TRANSMIT_0320&lt;/&gt;, que transfiere el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>fichero creado al sistema técnico.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

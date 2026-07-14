@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>CM_DP_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>CM_DP_KK</DOMNAME>
+    <HEADLEN>55</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>25</SCRLEN3>
+    <DDTEXT>Dunning by Collection Strategy or Dunning Procedure</DDTEXT>
+    <REPTEXT>Dunning by Collection Strategy or Dunning Procedure</REPTEXT>
+    <SCRTEXT_S>CS/DP</SCRTEXT_S>
+    <SCRTEXT_M>CollStr/DunnPro</SCRTEXT_M>
+    <SCRTEXT_L>Coll. Strat./Dunning Pro.</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnen nach Collection-Strategie oder Mahnverfahren</DDTEXT>
+     <REPTEXT>Mahnen nach Collection Strat. oder Mahnverfahren</REPTEXT>
+     <SCRTEXT_S>CS/MV</SCRTEXT_S>
+     <SCRTEXT_M>Coll./Mahnv.</SCRTEXT_M>
+     <SCRTEXT_L>Collection / Mahnverf.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Reclamar por estrategia de coleción o procedim. reclamación</DDTEXT>
+     <REPTEXT>Reclamar por estrategia colección o procedim. reclam.</REPTEXT>
+     <SCRTEXT_S>EC/PR</SCRTEXT_S>
+     <SCRTEXT_M>Col./Proc.recl.</SCRTEXT_M>
+     <SCRTEXT_L>Colección / Proc. reclam.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DD07L"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGACTIVITYCATEGORYT"
+    ]
+  }
+}

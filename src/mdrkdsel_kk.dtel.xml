@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MDRKDSEL_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MDRKDSEL_KK</DOMNAME>
+    <HEADLEN>25</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>25</SCRLEN3>
+    <DDTEXT>Selection by Print Date for Dunning History</DDTEXT>
+    <REPTEXT>Selection by Print Date</REPTEXT>
+    <SCRTEXT_S>Print Date</SCRTEXT_S>
+    <SCRTEXT_M>Print Date</SCRTEXT_M>
+    <SCRTEXT_L>Selection by Print Date</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Selektion nach Druckdatum für Mahnhistorie</DDTEXT>
+     <REPTEXT>Selektion nach Druckdatum</REPTEXT>
+     <SCRTEXT_S>Druckdatum</SCRTEXT_S>
+     <SCRTEXT_M>Druckdatum</SCRTEXT_M>
+     <SCRTEXT_L>Selektion nach Druckdatum</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Selección según fecha de impresión p.historial reclamación</DDTEXT>
+     <REPTEXT>Selección según fe.impr.</REPTEXT>
+     <SCRTEXT_S>Fe.impres.</SCRTEXT_S>
+     <SCRTEXT_M>Fecha impresión</SCRTEXT_M>
+     <SCRTEXT_L>Selección según fe.impr.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKDSEL_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKDSEL_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Am Druckdatum können Sie erkennen, ob eine Mahnung nur als</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnvorschlag vorliegt (Druckdatum ist initial) oder bereits ausgeführt</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>wurde (Druckdatum ist gesetzt).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Geben Sie eine &lt;LB&gt;1&lt;/&gt; an, wenn nur Mahnungen selektiert werden</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>sollen, die noch kein Druckdatum tragen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Geben Sie eine &lt;LB&gt;2&lt;/&gt; an, wenn nur Mahnungen selektiert werden</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>sollen, die bereits ein Druckdatum tragen.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKDSEL_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKDSEL_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>From the print date you can recognize whether a dunning notice exists</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>only as a dunning proposal (print date is initial) or has already been</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>executed (print date is set).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Specify &lt;LB&gt;1&lt;/&gt; if you only want to select dunning notices that do not</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>have a print date yet.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Specify &lt;LB&gt;2&lt;/&gt; if you only want to select dunning notices that already</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>have a print date.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MDRKDSEL_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MDRKDSEL_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>En la fecha de impresión puede detectar si una reclamación existe sólo</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>como propuesta de reclamación (la fecha de reclamación es inicial) o</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>bien ya se ha ejecutado (la fecha de reclamación está fijada).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Indique un &lt;LB&gt;1&lt;/&gt; cuando sólo deban seleccionarse las reclamaciones</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>que todavía no lleven fecha de impresión.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Indique un &lt;LB&gt;2&lt;/&gt; cuando sólo deban seleccionarse las reclamaciones</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>que ya lleven fecha de reclamación.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>FPC1</TCODE>
+    <CINFO>Ag==</CINFO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>FPC1</TCODE>
+    <S_WEBGUI>1</S_WEBGUI>
+    <S_WIN32>X</S_WIN32>
+    <S_PLATIN>X</S_PLATIN>
+    <S_DUMMY>X</S_DUMMY>
+    <S_DUMMY1>X</S_DUMMY1>
+    <S_DUMMY2>X</S_DUMMY2>
+   </TSTCC>
+   <TSTCT>
+    <SPRSL>E</SPRSL>
+    <TCODE>FPC1</TCODE>
+    <TTEXT>FI-CA Dunning - Cust.Dunn. Procedure</TTEXT>
+   </TSTCT>
+   <TSTCP>
+    <TCODE>FPC1</TCODE>
+    <PARAM>/*SM30 UPDATE=X;VIEWNAME=V_TFK047A;</PARAM>
+   </TSTCP>
+   <I18N_TPOOL>
+    <TSTCT>
+     <SPRSL>D</SPRSL>
+     <TTEXT>VKK Mahnen - Cust. Mahnverfahren</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>S</SPRSL>
+     <TTEXT>FI-CA Reclam.: Custom.proc.reclam.</TTEXT>
+    </TSTCT>
+   </I18N_TPOOL>
+   <HEAD>
+    <NAME>FPC1</NAME>
+    <TYPE>TR</TYPE>
+    <DISPLAY_NAME>FPC1</DISPLAY_NAME>
+    <STEXT>FI-CA Dunning - Cust.Dunn. Procedure</STEXT>
+    <CTYPE>P</CTYPE>
+    <ORGTCODE>SM30</ORGTCODE>
+    <CINFO>Ag==</CINFO>
+   </HEAD>
+   <USOBX>
+    <USOBX>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>!INHERIT</OBJECT>
+     <OKFLAG>N</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_DIS</OBJECT>
+     <OKFLAG>X</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <OKFLAG>Y</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TCODE</OBJECT>
+     <OKFLAG>X</OKFLAG>
+    </USOBX>
+   </USOBX>
+   <USOBT>
+    <USOBT>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>ACTVT</FIELD>
+    </USOBT>
+    <USOBT>
+     <NAME>FPC1</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>TABLE</FIELD>
+     <LOW>V_TFK047A</LOW>
+    </USOBT>
+   </USOBT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

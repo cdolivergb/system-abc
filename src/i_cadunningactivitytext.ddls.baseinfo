@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047LT"
+    ],
+    "ASSOCIATED": [
+      "I_LANGUAGE"
+    ]
+  }
+}

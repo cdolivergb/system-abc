@@ -1,0 +1,15 @@
+FUNCTION-POOL FKME.                         "MESSAGE-ID ..
+
+INCLUDE LFKLOCKCOM.
+
+TYPES: BEGIN OF TYPE_S_PBANK,                     ">>Note 1758081
+         SWIFT LIKE BNKA-SWIFT.
+         INCLUDE STRUCTURE BUS0BK.
+TYPES: END OF TYPE_S_PBANK.
+TYPES: TYPE_T_PBANK TYPE STANDARD TABLE OF TYPE_S_PBANK.
+
+DATA: T_BNKA TYPE TABLE OF BNKA WITH HEADER LINE. "<<Note 1758081
+
+DATA: G_MASS_SEPA,                                  "Note 1979354
+      G_FIRST_CALL VALUE 'X',                       "Note 1979354
+      G_GPART  TYPE  IGPART_T.                      "Note 1979354

@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MABTR_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>WRTV7</DOMNAME>
+    <HEADLEN>13</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Amount Limit</DDTEXT>
+    <REPTEXT>Amount limit</REPTEXT>
+    <SCRTEXT_S>Amt limit</SCRTEXT_S>
+    <SCRTEXT_M>Amount limit</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Amount Limit</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnbetragsgrenze</DDTEXT>
+     <REPTEXT>Betragsgrenze</REPTEXT>
+     <SCRTEXT_S>BetragsGr.</SCRTEXT_S>
+     <SCRTEXT_M>Betragsgrenze</SCRTEXT_M>
+     <SCRTEXT_L>Mahnbetragsgrenze</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Lím.impte.reclam.</DDTEXT>
+     <REPTEXT>Límite impte.</REPTEXT>
+     <SCRTEXT_S>ImpteRecl</SCRTEXT_S>
+     <SCRTEXT_M>Límite importe</SCRTEXT_M>
+     <SCRTEXT_L>Lím.impte.reclam.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MABTR_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0006</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00013</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MABTR_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00006</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Betragsgrenze, ab der eine bestimmte &lt;DS:DE.RLGEB_KK&gt;Mahnaktivität&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ausgeführt wird.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Jeder Mahnbetragsgrenze ist in Abhängigkeit vom Mahnverfahren, von der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnstufe, der Währung und Bonität eine Aktivität zugeordnet. Die</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Aktivität wird ausgeführt, sobald der Mahnbetrag eines Mahnverfahrens in</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>der entsprechenden Mahnstufe die Mahnbetragsgrenze überschreitet.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Diese Betragsgrenze wird nur dann verwendet, wenn Sie oberhalb eines</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>bestimmten Saldos eine alternative oder eine zusätzliche Mahnaktivität</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>einstellen möchten. Ansonsten tragen Sie Null ein.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Den Grenzbetrag für das Erreichen der Mahnstufe müssen Sie hier nicht</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>eintragen. Wenn Sie keine Mahnaktivität ab der Betragsgrenze Null</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>verwenden, gibt das System beim Sichern des Mahnverfahrens eine</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Warnmeldung aus.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MABTR_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0006</VERSION>
+      <TXTLINES>00014</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MABTR_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00006</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>/*</TDFORMAT>
+       <TDLINE>trados = docu -&gt; fi -&gt; fica</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Amount limit from which a specific</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.RLGEB_KK&gt;dunning activity&lt;/&gt; is executed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>An activity is assigned to every dunning amount limit dependent on the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning procedure, dunning level, currency, and creditworthiness. The</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>activity is executed as soon as the dunning amount for a dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedure exceeds the dunning amount limit in the appropriate dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>level.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This amount limit is only used if you want to configure an alternative</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>or additional dunning activity above a specific balance. Otherwise,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>enter a zero.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You do not have to enter the amount limit for reaching the dunning level</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>here. If you do not use a dunning activity from amount limit zero, the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>system issues a warning message when you save the dunning procedure.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>MABTR_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0006</VERSION>
+      <TXTLINES>00014</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>MABTR_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00006</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Límite de importe a partir del cual se ejecuta una</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.RLGEB_KK&gt;actividad de reclamación&lt;/&gt; determinada.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Cada límite de importe de reclamación tiene asignada una actividad</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dependiendo del procedimiento de reclamación, el nivel de reclamación,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>la moneda y la solvencia. La actividad se ejecutará cuando el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>importe de reclamación de un proceso de reclamación supere el límite</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de importe de reclamación en el nivel de reclamación correspondiente.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Este límite de importe sólo se utilizará si desea configurar una</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>actividad de reclamación alternativa o adicional por encima de un</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>saldo determinado. En caso contrario, indique cero.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El importe límite para alcanzar el nivel de reclamación no se tiene que</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>indicar aquí. Si no utiliza ninguna actividad de reclamación a partir</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>del límite de importe cero, el sistema emite un mensaje de advertencia</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>al grabar el procedimiento de reclamación.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

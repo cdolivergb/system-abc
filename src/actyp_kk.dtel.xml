@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ACTYP_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ACTYP_KK</DOMNAME>
+    <HEADLEN>02</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Activity Category</DDTEXT>
+    <REPTEXT>AC</REPTEXT>
+    <SCRTEXT_S>Activ.Cat.</SCRTEXT_S>
+    <SCRTEXT_M>Activity Cat.</SCRTEXT_M>
+    <SCRTEXT_L>Activity Category</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Aktivitätstyp</DDTEXT>
+     <REPTEXT>AT</REPTEXT>
+     <SCRTEXT_S>Aktiv-Typ</SCRTEXT_S>
+     <SCRTEXT_M>Aktiv-Typ</SCRTEXT_M>
+     <SCRTEXT_L>Aktivitätstyp</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tipo de actividad</DDTEXT>
+     <REPTEXT>TA</REPTEXT>
+     <SCRTEXT_S>Tipo act.</SCRTEXT_S>
+     <SCRTEXT_M>Tipo actividad</SCRTEXT_M>
+     <SCRTEXT_L>Tipo de actividad</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTYP_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0019</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00016</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00019</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Schlüssel für einen Typ von Mahnaktivitäten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;use&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>01 = Schlüssel für den Typ von Mahnaktivitäten, die bei offenen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnverfahren ausgeführt werden müssen (z.B. Mahnschreiben initiieren)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>02 = Schlüssel für den Typ von Mahnaktivitäten, die bei der Beendigung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>eines Mahnverfahrens ausgeführt werden müssen  (z.B. Aufheben einer</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Fakturasperre)</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Dieser Typ wird nur von der Branche Versicherungen benutzt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>03 = Schlüssel für den Typ von Mahnaktivitäten, die bei der Mahnung von</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Eingangskorrespondenzen ausgeführt werden müssen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Hinweis für die Branchenkomponente Versicherung&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Zusätzlich werden folgende Schlüssel im Mahnen nach Mahnverfahren für</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Versicherungen unterstützt:</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M1 = Bei Abwicklung über Maklerinkasso wird die Aktivität bei offenen</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnverfahren nicht ausgeführt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M2 = Bei Abwicklung über Maklerinkasso wird die Aktivität bei Beendigung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>des Mahnverfahrens nicht ausgeführt.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTYP_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0019</VERSION>
+      <TXTLINES>00015</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00019</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Key for a category of dunning activities</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;use&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>01 = key for the dunning activity category that must be executed for</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>open dunning procedures (such as initiate dunning letter).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>02 = key for the dunning activity category that must be executed when</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ending a dunning procedure (such as lift invoice lock).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>This category is only used by the insurance industry.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>03 = key for the dunning activity category that must be executed when</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning incoming correspondence.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Note for the industry component Insurance&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>In addition, the following keys are supported in dunning by dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedure for insurance companies:</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M1 = For processing via broker collection, the activity is not executed</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>for open dunning procedures.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M2 = For processing via broker collection, the activity is not executed</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>on completion of the dunning procedure.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACTYP_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0019</VERSION>
+      <TXTLINES>00017</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACTYP_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00019</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Clave para un tipo de actividad de reclamación</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;use&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>01 = clave para el tipo de actividad de reclamación que se debe ejecutar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>en un procedimiento de reclamación abierto (por ejemplo, iniciar una</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>02 = clave para el tipo de actividad de reclamación que se debe ejecutar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>al finalizar un procedimiento de reclamación (por ejemplo, anular un</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>bloqueo de factura).</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AL</TDFORMAT>
+       <TDLINE>Este tipo sólo se utiliza en el sector de seguros.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>03 = clave para el tipo de actividad de reclamación que se debe ejecutar</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>en la reclamación de correspondencias recibidas.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>&lt;ZH&gt;Nota para el componente empresarial Seguro&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Además se soportan las claves siguientes en la reclamación según el</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedimiento de reclamación para seguros:</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M1 = En back office por cobro de corredor, la actividad no se ejecuta en</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>procedimientos de reclamación abiertos.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>B1</TDFORMAT>
+       <TDLINE>M2 = En back office por cobro de corredor, la actividad no se ejecuta en</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>finalizaciones del procedimiento de reclamación.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

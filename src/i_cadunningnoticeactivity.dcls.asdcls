@@ -1,0 +1,6 @@
+@EndUserText.label: 'Rolle für I_CADunningNoticeActivity' 
+@MappingRole: true 
+define role I_CADunningNoticeActivity { 
+  grant select on I_CADunningNoticeActivity
+     where ( ) =  aspect pfcg_auth ( F_KKDU, FBTCH = '03' );
+}

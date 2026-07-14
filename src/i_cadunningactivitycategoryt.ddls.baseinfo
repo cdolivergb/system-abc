@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "DD07T"
+    ],
+    "ASSOCIATED": [
+      "I_LANGUAGE"
+    ]
+  }
+}

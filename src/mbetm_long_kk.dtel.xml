@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>MBETM_LONG_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>WERTV12</DOMNAME>
+    <HEADLEN>13</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Dunned Amount in Transaction Currency</DDTEXT>
+    <REPTEXT>Dunned Amt</REPTEXT>
+    <SCRTEXT_S>Dunned Amt</SCRTEXT_S>
+    <SCRTEXT_M>Dunned Amt</SCRTEXT_M>
+    <SCRTEXT_L>Dunned Amount in Transaction Currency</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Gemahnter Betrag in Transaktionswährung</DDTEXT>
+     <REPTEXT>Mahnbetrag</REPTEXT>
+     <SCRTEXT_S>Mahnbetrag</SCRTEXT_S>
+     <SCRTEXT_M>Mahnbetrag</SCRTEXT_M>
+     <SCRTEXT_L>Mahnbetrag in Transaktionswährung</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Importe reclamado en moneda de la transacción</DDTEXT>
+     <REPTEXT>Impte.reclam.</REPTEXT>
+     <SCRTEXT_S>Impt.recl.</SCRTEXT_S>
+     <SCRTEXT_M>Impte.reclamado</SCRTEXT_M>
+     <SCRTEXT_L>Importe reclamado en moneda transacción</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

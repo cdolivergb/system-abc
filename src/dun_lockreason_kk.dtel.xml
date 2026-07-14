@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>DUN_LOCKREASON_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MANSP_KK</DOMNAME>
+    <LOGFLAG>X</LOGFLAG>
+    <HEADLEN>02</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Dunning Lock Reason</DDTEXT>
+    <REPTEXT>DL</REPTEXT>
+    <SCRTEXT_S>Dunn. Lock</SCRTEXT_S>
+    <SCRTEXT_M>DunnLockReason</SCRTEXT_M>
+    <SCRTEXT_L>Dunning Lock Reason</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <DEFFDNAME>DUNN_BLOCK</DEFFDNAME>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahnsperrgrund</DDTEXT>
+     <REPTEXT>MS</REPTEXT>
+     <SCRTEXT_S>Mahnsperre</SCRTEXT_S>
+     <SCRTEXT_M>Mahnsperrgrund</SCRTEXT_M>
+     <SCRTEXT_L>Mahnsperrgrund</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Motivo de bloqueo de reclamación</DDTEXT>
+     <REPTEXT>BR</REPTEXT>
+     <SCRTEXT_S>Bloq.recl.</SCRTEXT_S>
+     <SCRTEXT_M>Mot.bloq.recl.</SCRTEXT_M>
+     <SCRTEXT_L>Motivo bloqueo recl.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUN_LOCKREASON_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0004</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00014</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUN_LOCKREASON_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00004</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Schlüssel, der einen Grund für das Sperren eines offenen Postens zum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnen definiert.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Durch Zuordnung einer Mahnsperre bewirken Sie, dass mahnfällige Posten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>mit der Ausführung des Mahnprogramms &lt;DS:DE.XMAHN_KK&gt;eingeschränkt&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>bzw. nicht gemahnt werden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Zum Mahnen gesperrte Posten gehen nicht in die</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.MINBT_KK&gt;Grenzbetragsprüfung&lt;/&gt; ein. Ferner wechseln diese</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Posten, solange sie gesperrt sind, nicht die &lt;DS:DE.MAHNS_KK&gt;Mahnstufe</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt;.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;WHAT_TO_DO&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Die Mahnsperre hinterlegen Sie im Stammsatz des</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:GLOS.Vertragskonto&gt;Vertragskontos&lt;/&gt; auf der Ebene</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Vertragskonto/Geschäftspartner.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Sie können auch einzelne Posten zum Mahnen sperren. Geben Sie dazu den</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Sperrgrund in der entsprechenden Belegposition ein.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUN_LOCKREASON_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0004</VERSION>
+      <TXTLINES>00012</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUN_LOCKREASON_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00004</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Key where a reason for locking an open item for dunning is defined.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>By assigning a dunning lock, you ensure that items due for dunning are</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.XMAHN_KK&gt;restricted&lt;/&gt;, and/or not dunned when the dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>program is executed.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Items locked for dunning are not included in a &lt;DS:DE.MINBT_KK&gt;minimum</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>amount check&lt;/&gt;. Nor do they change the &lt;DS:DE.MAHNS_KK&gt;dunning levels</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;/&gt; while locked.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;WHAT_TO_DO&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You define a dunning lock in the master record of the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:GLOS.contract account&gt;contract account&lt;/&gt; on the contract</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>account/business partner level.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You can lock individual items for dunning by entering the lock reason in</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the corresponding line item.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUN_LOCKREASON_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0004</VERSION>
+      <TXTLINES>00014</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUN_LOCKREASON_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00004</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Clave mediante la cual se ha definido el motivo de bloqueo de la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación de una partida abierta.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Con la asignación de un bloqueo de reclamación, el usuario provoca que</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>al ejecutar el programa de reclamación no se reclamen las partidas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>vencidas o se reclamen de forma &lt;DS:DE.XMAHN_KK&gt;delimitada&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Las partidas bloqueadas para reclamación no se incluyen en la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>&lt;DS:DE.MINBT_KK&gt;verificación del importe límite&lt;/&gt;. Además, estas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partidas tampoco cambian el &lt;DS:DE.MAHNS_KK&gt;nivel de reclamación&lt;/&gt;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>mientras están bloqueadas.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;WHAT_TO_DO&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Almacene el nivel de reclamación en el registro maestro de la cuenta</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contrato en el nivel de cuenta contrato / interlocutor comercial.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>También puede bloquear la reclamación de partidas individuales. Para</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ello, indique un motivo de bloqueo en la correspondiente posición de</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>documento .</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

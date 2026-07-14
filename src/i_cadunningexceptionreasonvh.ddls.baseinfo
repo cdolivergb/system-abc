@@ -1,0 +1,8 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "I_CADUNNINGEXCEPTIONREASON",
+      "I_CADUNNINGEXCEPTIONREASONTEXT"
+    ]
+  }
+}

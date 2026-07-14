@@ -1,0 +1,282 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ACKEY_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ACKEY_KK</DOMNAME>
+    <HEADLEN>04</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Activity</DDTEXT>
+    <REPTEXT>Act.</REPTEXT>
+    <SCRTEXT_S>Activity</SCRTEXT_S>
+    <SCRTEXT_M>Activity</SCRTEXT_M>
+    <SCRTEXT_L>Activity</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Aktivität</DDTEXT>
+     <REPTEXT>Akt.</REPTEXT>
+     <SCRTEXT_S>Aktivität</SCRTEXT_S>
+     <SCRTEXT_M>Aktivität</SCRTEXT_M>
+     <SCRTEXT_L>Aktivität</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Actividad</DDTEXT>
+     <REPTEXT>Act.</REPTEXT>
+     <SCRTEXT_S>Actividad</SCRTEXT_S>
+     <SCRTEXT_M>Actividad</SCRTEXT_M>
+     <SCRTEXT_L>Actividad</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACKEY_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0017</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00010</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACKEY_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00017</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Schlüssel für eine Aktivität, die bei der Erstellung einer Mahnung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>ausgeführt wird.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Im Customizing werden die Aktivitäten den einzelnen Mahnstufen eines</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnverfahrens zugewiesen. Mit Ausführung des Mahnlaufs werden für eine</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Mahnstufe eines Mahnverfahrens die zu den Aktivitäten hinterlegten</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Funktionsbausteine aufgerufen.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der Aktivitätenschlüssel &lt;LB&gt;0001&lt;/&gt; sorgt beispielsweise dafür, dass</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>für die Mahnstufen, für die er hinterlegt ist, eine Korrespond</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>enzanforderung im Korrespondenzcontainer geschrieben wird, die anschließ</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>end im Korrespondenzdrucklaufes ausgegeben wird.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACKEY_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0017</VERSION>
+      <TXTLINES>00010</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACKEY_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00017</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Key representing an activity that is carried out in connection with the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>creation of a dunning notice.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>You assign these activities to the individual dunning levels of a</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>dunning procedure in Customizing. When you execute the dunning run, the</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>system then accesses those function modules defined for each activity</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>for each dunning level within a dunning procedure.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;WHAT_TO_DO&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Activity key &lt;LB&gt;0001&lt;/&gt;, for example, ensures that for those dunning</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>levels for which it is defined, a correspondence request is written in</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>the correspondence container and then output during the correspondence</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>print run.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>ACKEY_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0017</VERSION>
+      <TXTLINES>00010</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>ACKEY_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00017</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Clave para una actividad que se ejecuta al crear una reclamación.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;USE&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>En el Customizing se asignan las actividades a cada uno de los niveles</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de reclamación de un procedimiento de reclamación. Al ejecutar la</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>reclamación se llaman, para cada nivel de reclamación del procedimiento</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de reclamación, los módulos de funciones almacenados para las</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>actividades.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;EXAMPLES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>La clave de actividades &lt;LB&gt;0001&lt;/&gt; se encarga, por ejemplo, de grabar,</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>para los niveles de reclamación para los que está almacenada, una</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>solicitud de correspondencia en el container de correspondencia, la cual</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>se editará mediante el proceso de impresión de correspondencia.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEPENDENCIES&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,29 @@
+FUNCTION FKK_DUNNING_MESSAGE_APPEND.
+*"----------------------------------------------------------------------
+*"*"Lokale Schnittstelle:
+*"       IMPORTING
+*"             VALUE(MSORT) LIKE  FIMSG-MSORT OPTIONAL
+*"             VALUE(MSGID) LIKE  FIMSG-MSGID
+*"             VALUE(MSGTY) LIKE  FIMSG-MSGTY DEFAULT 'S'
+*"             VALUE(MSGNO) LIKE  FIMSG-MSGNO
+*"             VALUE(MSGV1) OPTIONAL
+*"             VALUE(MSGV2) OPTIONAL
+*"             VALUE(MSGV3) OPTIONAL
+*"             VALUE(MSGV4) OPTIONAL
+*"             VALUE(MSGPR) LIKE  FIMSG-MSGPR
+*"       TABLES
+*"              T_FIMSG STRUCTURE  FIMSG
+*"----------------------------------------------------------------------
+
+  T_FIMSG-MSORT = MSORT.
+  T_FIMSG-MSGID = MSGID.
+  T_FIMSG-MSGTY = MSGTY.
+  T_FIMSG-MSGNO = MSGNO.
+  WRITE MSGV1 TO T_FIMSG-MSGV1 LEFT-JUSTIFIED.
+  WRITE MSGV2 TO T_FIMSG-MSGV2 LEFT-JUSTIFIED.
+  WRITE MSGV3 TO T_FIMSG-MSGV3 LEFT-JUSTIFIED.
+  WRITE MSGV4 TO T_FIMSG-MSGV4 LEFT-JUSTIFIED.
+  T_FIMSG-MSGPR = MSGPR.
+  APPEND T_FIMSG.
+
+ENDFUNCTION.

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CUS0" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <CUS0>
+    <HEADER>
+     <ACTIVITY>_FICABTDU_VTFKPKDUN</ACTIVITY>
+     <DOCU_ID>SIMG_FICABTDU_VTFKPKDUN</DOCU_ID>
+     <ATTRIBUTES>_FICABTDU_VTFKPKDUN</ATTRIBUTES>
+     <C_ACTIVITY>_FICABTDU_VTFKPKDUN</C_ACTIVITY>
+     <TCODE>S_EMO_14000322</TCODE>
+    </HEADER>
+    <TEXTS>
+     <CUS_IMGACT>
+      <SPRAS>D</SPRAS>
+      <ACTIVITY>_FICABTDU_VTFKPKDUN</ACTIVITY>
+      <TEXT>Postenkennzeichen für Mahnausnahmen pflegen</TEXT>
+     </CUS_IMGACT>
+     <CUS_IMGACT>
+      <SPRAS>E</SPRAS>
+      <ACTIVITY>_FICABTDU_VTFKPKDUN</ACTIVITY>
+      <TEXT>Maintain Item Indicators for Dunning Exceptions</TEXT>
+     </CUS_IMGACT>
+     <CUS_IMGACT>
+      <SPRAS>S</SPRAS>
+      <ACTIVITY>_FICABTDU_VTFKPKDUN</ACTIVITY>
+      <TEXT>Actualizar indicador de partida de excepciones de reclamación</TEXT>
+     </CUS_IMGACT>
+    </TEXTS>
+   </CUS0>
+  </asx:values>
+ </asx:abap>
+</abapGit>

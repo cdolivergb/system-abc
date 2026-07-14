@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TRAN" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TSTC>
+    <TCODE>FQM0</TCODE>
+    <CINFO>Ag==</CINFO>
+   </TSTC>
+   <TSTCC>
+    <TCODE>FQM0</TCODE>
+    <S_WEBGUI>1</S_WEBGUI>
+    <S_WIN32>X</S_WIN32>
+    <S_PLATIN>X</S_PLATIN>
+    <S_DUMMY>X</S_DUMMY>
+    <S_DUMMY1>X</S_DUMMY1>
+    <S_DUMMY2>X</S_DUMMY2>
+   </TSTCC>
+   <TSTCT>
+    <SPRSL>E</SPRSL>
+    <TCODE>FQM0</TCODE>
+    <TTEXT>FI-CA Dunning - Cust.Dunn.Groupings</TTEXT>
+   </TSTCT>
+   <TSTCP>
+    <TCODE>FQM0</TCODE>
+    <PARAM>/*SM30 VIEWNAME=V_TFK047L;UPDATE=X;</PARAM>
+   </TSTCP>
+   <I18N_TPOOL>
+    <TSTCT>
+     <SPRSL>D</SPRSL>
+     <TTEXT>VKK Mahnen - Cust. Mahngruppierungen</TTEXT>
+    </TSTCT>
+    <TSTCT>
+     <SPRSL>S</SPRSL>
+     <TTEXT>Reclam.FI-CA: Cust.grupos de reclam.</TTEXT>
+    </TSTCT>
+   </I18N_TPOOL>
+   <HEAD>
+    <NAME>FQM0</NAME>
+    <TYPE>TR</TYPE>
+    <DISPLAY_NAME>FQM0</DISPLAY_NAME>
+    <STEXT>FI-CA Dunning - Cust.Dunn.Groupings</STEXT>
+    <CTYPE>P</CTYPE>
+    <ORGTCODE>SM30</ORGTCODE>
+    <CINFO>Ag==</CINFO>
+   </HEAD>
+   <USOBX>
+    <USOBX>
+     <NAME>FQM0</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>!INHERIT</OBJECT>
+     <OKFLAG>N</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>FQM0</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <OKFLAG>Y</OKFLAG>
+    </USOBX>
+    <USOBX>
+     <NAME>FQM0</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TCODE</OBJECT>
+     <OKFLAG>X</OKFLAG>
+    </USOBX>
+   </USOBX>
+   <USOBT>
+    <USOBT>
+     <NAME>FQM0</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>ACTVT</FIELD>
+    </USOBT>
+    <USOBT>
+     <NAME>FQM0</NAME>
+     <TYPE>TR</TYPE>
+     <OBJECT>S_TABU_NAM</OBJECT>
+     <FIELD>TABLE</FIELD>
+     <LOW>V_TFK047L</LOW>
+    </USOBT>
+   </USOBT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

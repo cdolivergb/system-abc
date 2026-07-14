@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_VIEW" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD25V>
+    <VIEWNAME>V_TFK047N</VIEWNAME>
+    <AS4LOCAL>A</AS4LOCAL>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <AGGTYPE>V</AGGTYPE>
+    <ROOTTAB>TFK047N</ROOTTAB>
+    <DDTEXT>Define Dunning Grouping</DDTEXT>
+    <VIEWCLASS>C</VIEWCLASS>
+    <GLOBALFLAG>X</GLOBALFLAG>
+   </DD25V>
+   <DD26V_TABLE>
+    <DD26V>
+     <VIEWNAME>V_TFK047N</VIEWNAME>
+     <TABNAME>TFK047N</TABNAME>
+     <TABPOS>0001</TABPOS>
+     <FORTABNAME>TFK047N</FORTABNAME>
+    </DD26V>
+   </DD26V_TABLE>
+   <DD27P_TABLE>
+    <DD27P>
+     <VIEWFIELD>MANDT</VIEWFIELD>
+     <TABNAME>TFK047N</TABNAME>
+     <FIELDNAME>MANDT</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>MGRUP</VIEWFIELD>
+     <TABNAME>TFK047N</TABNAME>
+     <FIELDNAME>MGRUP</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <RDONLY>S</RDONLY>
+     <LOGFLAG>X</LOGFLAG>
+    </DD27P>
+    <DD27P>
+     <VIEWFIELD>FNAME</VIEWFIELD>
+     <TABNAME>TFK047N</TABNAME>
+     <FIELDNAME>FNAME</FIELDNAME>
+     <KEYFLAG>X</KEYFLAG>
+     <CHECKTABLE>DD03L</CHECKTABLE>
+     <SHLPORIGIN>X</SHLPORIGIN>
+    </DD27P>
+   </DD27P_TABLE>
+   <TABL_EXTRAS>
+    <TDDAT>
+     <TABNAME>V_TFK047N</TABNAME>
+     <CCLASS>FC11</CCLASS>
+    </TDDAT>
+   </TABL_EXTRAS>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD25_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Mahngruppierung definieren</DDTEXT>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Definir agrupación de reclamaciones</DDTEXT>
+    </item>
+   </DD25_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047E"
+    ],
+    "ASSOCIATED": [
+      "I_CACHARGESSCHEMATEXT"
+    ]
+  }
+}

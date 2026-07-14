@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ADRKDMA_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>BU_ADRKIND</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Address type for alternative dunning recipient</DDTEXT>
+    <REPTEXT>Addr.Type</REPTEXT>
+    <SCRTEXT_S>Dun.addr.</SCRTEXT_S>
+    <SCRTEXT_M>Dun.addr.type</SCRTEXT_M>
+    <SCRTEXT_L>Dunning address type</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Adressart abweichender Mahnempfänger</DDTEXT>
+     <REPTEXT>Adressart</REPTEXT>
+     <SCRTEXT_S>AdrArt MaE</SCRTEXT_S>
+     <SCRTEXT_M>AdrArt MaEmpf.</SCRTEXT_M>
+     <SCRTEXT_L>Adressart Mahnempf.</SCRTEXT_L>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Clase de dirección del receptor alternativo de reclamación</DDTEXT>
+     <REPTEXT>Cl.direc.</REPTEXT>
+     <SCRTEXT_S>ClDirRRecl</SCRTEXT_S>
+     <SCRTEXT_M>ClDirRecepRecl</SCRTEXT_M>
+     <SCRTEXT_L>ClDireccReceptReclam</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

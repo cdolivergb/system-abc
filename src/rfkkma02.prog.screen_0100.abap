@@ -1,0 +1,25 @@
+process before output.
+* PBO FLOW LOGIC FOR TABLECONTROL 'TABCONT_MAKT'
+* MODULE TABCONT_MAKT_CHANGE_TC_ATTR.
+* MODULE TABCONT_MAKT_CHANGE_COL_ATTR.
+  module set_header.
+  loop at   i_fkkmakt
+       with control tabcont_makt
+       cursor tabcont_makt-current_line.
+*   MODULE TABCONT_MAKT_CHANGE_FIELD_ATTR
+  endloop.
+
+ MODULE STATUS.
+*LOOP AT I_FKKMAKT WITH CONTROL TFKKMAKT CURSOR TFKKMAKT-CURRENT_LINE.
+*ENDLOOP.
+
+process after input.
+* PAI FLOW LOGIC FOR TABLECONTROL 'TABCONT_MAKT'
+  loop at i_fkkmakt.
+  endloop.
+* MODULE TABCONT_MAKT_CHANGE_TC_ATTR.
+* MODULE TABCONT_MAKT_CHANGE_COL_ATTR.
+
+*LOOP AT I_FKKMAKT.
+*ENDLOOP.
+ MODULE EXIT_0100.

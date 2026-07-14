@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SHLP" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD30V>
+    <SHLPNAME>F4_CHARGE_CATEGORY</SHLPNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DDTEXT>dsda</DDTEXT>
+    <ISSIMPLE>X</ISSIMPLE>
+    <SELMETHOD>TFK047H</SELMETHOD>
+    <SELMTYPE>T</SELMTYPE>
+    <TEXTTAB>TFK047HT</TEXTTAB>
+    <DIALOGTYPE>D</DIALOGTYPE>
+   </DD30V>
+   <DD32P_TABLE>
+    <DD32P>
+     <SHLPNAME>F4_CHARGE_CATEGORY</SHLPNAME>
+     <FIELDNAME>CHGTY</FIELDNAME>
+     <FLPOSITION>0001</FLPOSITION>
+     <ROLLNAME>CHGTY_KK</ROLLNAME>
+     <SHLPOUTPUT>X</SHLPOUTPUT>
+     <SHLPLISPOS>01</SHLPLISPOS>
+     <SCRLEN3>20</SCRLEN3>
+    </DD32P>
+   </DD32P_TABLE>
+  </asx:values>
+ </asx:abap>
+</abapGit>

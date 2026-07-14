@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>DUNNINGCOUNTER01_KK</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>INT4</DOMNAME>
+    <HEADLEN>15</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <DDTEXT>Counter for Dunning Prop. Run: No. of Selected Item Groups</DDTEXT>
+    <REPTEXT>Tested Cases</REPTEXT>
+    <SCRTEXT_S>Tested</SCRTEXT_S>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>D</DDLANGUAGE>
+     <DDTEXT>Zähler Mahnvorschlagslauf: Anzahl selektierter Postengruppen</DDTEXT>
+     <REPTEXT>getestete Fälle</REPTEXT>
+     <SCRTEXT_S>getestet</SCRTEXT_S>
+    </item>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Contador ejec.propuestas reclam.: Ctd.grupos part.seleccion.</DDTEXT>
+     <REPTEXT>Casos verific.</REPTEXT>
+     <SCRTEXT_S>verificado</SCRTEXT_S>
+    </item>
+   </DD04_TEXTS>
+   <LONGTEXTS>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUNNINGCOUNTER01_KK</OBJECT>
+      <LANGU>D</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <MASTERLANG>X</MASTERLANG>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUNNINGCOUNTER01_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>D</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Anzahl der Geschäftspartner (bei Parallelisierung nach Geschäftspartner</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(&lt;LS&gt;GPART&lt;/&gt;)) bzw. Anzahl der Vertragskonten (bei Parallelisierung</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>nachVertragskonten (VKONT)), deren Posten selektiert wurden.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Bei Parallelisierung nach &lt;LS&gt;VKONT&lt;/&gt; wird jede</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>Geschäftspartner-Vertragskontobeziehung einzeln gezählt.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Der vorliegende Zähler stimmt mit dem Standardzähler zur Anzahl der</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>getesteten Fälle überein.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUNNINGCOUNTER01_KK</OBJECT>
+      <LANGU>E</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <TXTLINES>00007</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUNNINGCOUNTER01_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>E</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Number of business partners (parallelization by business partner) (</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>=</TDFORMAT>
+       <TDLINE>&lt;LS&gt;GPART&lt;/&gt;)) or number of contract accounts (parallelization by</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>contract accounts (VKONT)) whose items were selected.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>For parallelization by &lt;LS&gt;VKONT&lt;/&gt;, each business partner-contract</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>account relationship is counted individually.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>This counter agrees with the standard counter for the number of cases</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>tested.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+    <item>
+     <DOKIL>
+      <ID>DE</ID>
+      <OBJECT>DUNNINGCOUNTER01_KK</OBJECT>
+      <LANGU>S</LANGU>
+      <TYP>E</TYP>
+      <VERSION>0002</VERSION>
+      <TXTLINES>00008</TXTLINES>
+      <DOKSTATE>A</DOKSTATE>
+     </DOKIL>
+     <HEAD>
+      <TDOBJECT>DOKU</TDOBJECT>
+      <TDNAME>DUNNINGCOUNTER01_KK</TDNAME>
+      <TDID>DE</TDID>
+      <TDSPRAS>S</TDSPRAS>
+      <TDFORM>S_DOCU_SHOW</TDFORM>
+      <TDSTYLE>S_DOCUS1</TDSTYLE>
+      <TDVERSION>00002</TDVERSION>
+      <TDLINESIZE>072</TDLINESIZE>
+     </HEAD>
+     <LINES>
+      <TLINE>
+       <TDFORMAT>U1</TDFORMAT>
+       <TDLINE>&amp;DEFINITION&amp;</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>Cantidad de interlocutores comerciales (en el tratamiento paralelo por</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>interlocutor comercial (&lt;LS&gt;GPART&lt;/&gt;)) o cantidad de cuentas contrato</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>(en el tratamiento paralelo por cuentas contrato (VKONT)), cuyas</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>partidas se seleccionaron.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>En el tratamiento paralelo por &lt;LS&gt;VKONT&lt;/&gt; cada una de las relaciones</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>interlocutor comercial-cuenta contrato se cuenta individualmente.</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDFORMAT>AS</TDFORMAT>
+       <TDLINE>El contador existente coincide con el contador estándar en la cantidad</TDLINE>
+      </TLINE>
+      <TLINE>
+       <TDLINE>de casos verificados.</TDLINE>
+      </TLINE>
+     </LINES>
+    </item>
+   </LONGTEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

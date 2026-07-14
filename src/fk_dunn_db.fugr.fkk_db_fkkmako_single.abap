@@ -1,0 +1,26 @@
+FUNCTION FKK_DB_FKKMAKO_SINGLE.
+*"----------------------------------------------------------------------
+*"*"Lokale Schnittstelle:
+*"  IMPORTING
+*"     REFERENCE(X_LAUFD) LIKE  FKKMAKO-LAUFD
+*"     REFERENCE(X_LAUFI) LIKE  FKKMAKO-LAUFI
+*"     REFERENCE(X_GPART) LIKE  FKKMAKO-GPART
+*"     REFERENCE(X_VKONT) LIKE  FKKMAKO-VKONT
+*"     REFERENCE(X_MAZAE) LIKE  FKKMAKO-MAZAE
+*"  EXPORTING
+*"     REFERENCE(Y_FKKMAKO) LIKE  FKKMAKO STRUCTURE  FKKMAKO
+*"  EXCEPTIONS
+*"      NOT_FOUND
+*"----------------------------------------------------------------------
+
+  SELECT SINGLE * FROM FKKMAKO INTO Y_FKKMAKO
+    WHERE LAUFD = X_LAUFD
+      AND LAUFI = X_LAUFI
+      AND GPART = X_GPART
+      AND VKONT = X_VKONT
+      AND MAZAE = X_MAZAE.
+  IF SY-SUBRC NE 0.
+    RAISE NOT_FOUND.
+  ENDIF.
+
+ENDFUNCTION.

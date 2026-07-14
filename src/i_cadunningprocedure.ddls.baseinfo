@@ -1,0 +1,13 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "TFK047A"
+    ],
+    "ASSOCIATED": [
+      "I_CADUNNINGPROCEDURE",
+      "I_CADUNNINGPROCEDURECATEGORY",
+      "I_CADUNNINGPROCEDURETEXT",
+      "I_FACTORYCALENDAR"
+    ]
+  }
+}
