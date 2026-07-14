@@ -1,0 +1,26 @@
+[
+  {
+    "mandt": "100",
+    "spras": "E",
+    "mahnv": "01",
+    "mtext": "Dunning Procedure 01"
+  },
+  {
+    "mandt": "100",
+    "spras": "E",
+    "mahnv": "02",
+    "mtext": "Alternative Procedure for Dunning Installments"
+  },
+  {
+    "mandt": "100",
+    "spras": "S",
+    "mahnv": "01",
+    "mtext": "Dunning Procedure 01"
+  },
+  {
+    "mandt": "100",
+    "spras": "S",
+    "mahnv": "02",
+    "mtext": "Alternative Procedure for Dunning Installments"
+  }
+]

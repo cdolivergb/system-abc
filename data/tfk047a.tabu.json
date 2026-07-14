@@ -1,0 +1,28 @@
+[
+  {
+    "mandt": "100",
+    "mahnv": "01",
+    "mvtyp": "01",
+    "altmv": "02",
+    "altmv2": "",
+    "vlmst": "3",
+    "xdlod": "",
+    "xmfac": "",
+    "mfcid": "",
+    "not_lower_dl": "",
+    "vbgut": "0"
+  },
+  {
+    "mandt": "100",
+    "mahnv": "02",
+    "mvtyp": "02",
+    "altmv": "",
+    "altmv2": "",
+    "vlmst": "0",
+    "xdlod": "",
+    "xmfac": "",
+    "mfcid": "",
+    "not_lower_dl": "",
+    "vbgut": "0"
+  }
+]
