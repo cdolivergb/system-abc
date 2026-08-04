@@ -1,0 +1,1658 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/sap-manifest-schema.json",
+  "title": "SAP Machine-Executable Implementation Manifest",
+  "description": "Schema for a repository-aware, machine-executable SAP implementation manifest. The manifest describes repository findings, SAP repository objects, configuration changes, Git file changes, synchronization, activation, transport, and round-trip validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "solution",
+    "repository_snapshot",
+    "execution_policy",
+    "repository_findings",
+    "assumptions",
+    "preflight_resolvers",
+    "repository_objects",
+    "configuration_changes",
+    "repository_file_changes",
+    "integration_objects",
+    "security_objects",
+    "operational_objects",
+    "synchronization_actions",
+    "activation_sequence",
+    "round_trip_validation",
+    "object_count_summary",
+    "coverage_check"
+  ],
+  "properties": {
+    "solution": {
+      "$ref": "#/$defs/solution"
+    },
+    "repository_snapshot": {
+      "$ref": "#/$defs/repositorySnapshot"
+    },
+    "execution_policy": {
+      "$ref": "#/$defs/executionPolicy"
+    },
+    "repository_findings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repositoryFinding"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assumption"
+      }
+    },
+    "preflight_resolvers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/preflightResolver"
+      }
+    },
+    "repository_objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repositoryObject"
+      }
+    },
+    "configuration_changes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/configurationChange"
+      }
+    },
+    "repository_file_changes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/repositoryFileChange"
+      }
+    },
+    "integration_objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/integrationObject"
+      }
+    },
+    "security_objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/securityObject"
+      }
+    },
+    "operational_objects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/operationalObject"
+      }
+    },
+    "synchronization_actions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/synchronizationAction"
+      }
+    },
+    "activation_sequence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/activationStep"
+      }
+    },
+    "round_trip_validation": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/roundTripValidation"
+      }
+    },
+    "object_count_summary": {
+      "$ref": "#/$defs/objectCountSummary"
+    },
+    "coverage_check": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/coverageCheck"
+      }
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stringMap": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "freeObject": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "classification": {
+      "type": "string",
+      "const": "MANDATORY"
+    },
+    "sourceBasis": {
+      "type": "string",
+      "enum": [
+        "SOURCE_EXPLICIT",
+        "SOURCE_IMPLIED",
+        "ARCHITECTURE_INFERENCE",
+        "REPOSITORY_EVIDENCE"
+      ]
+    },
+    "failureBehaviour": {
+      "type": "string",
+      "enum": [
+        "ABORT",
+        "ROLLBACK_AND_ABORT",
+        "RETRY_THEN_ABORT",
+        "SKIP_DEPENDENTS_AND_ABORT"
+      ]
+    },
+    "retryability": {
+      "type": "string",
+      "enum": [
+        "NOT_RETRYABLE",
+        "RETRYABLE",
+        "RETRYABLE_WITH_REFRESH"
+      ]
+    },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system_role",
+        "product",
+        "version",
+        "system_id",
+        "tenant_or_client"
+      ],
+      "properties": {
+        "system_role": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "product": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "version": {
+          "type": "string"
+        },
+        "system_id": {
+          "type": "string"
+        },
+        "tenant_or_client": {
+          "type": "string"
+        }
+      }
+    },
+    "solution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement_id",
+        "title",
+        "systems",
+        "summary",
+        "selected_architecture"
+      ],
+      "properties": {
+        "requirement_id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "title": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "systems": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/system"
+          }
+        },
+        "summary": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "selected_architecture": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "repositorySnapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "branch",
+        "base_commit_sha",
+        "sap_system_id",
+        "sap_client",
+        "last_sap_export_timestamp",
+        "synchronization_verified",
+        "working_tree_clean",
+        "pending_export_detected"
+      ],
+      "properties": {
+        "repository": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "branch": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "base_commit_sha": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sap_system_id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sap_client": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "last_sap_export_timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "synchronization_verified": {
+          "type": "boolean",
+          "const": true
+        },
+        "working_tree_clean": {
+          "type": "boolean",
+          "const": true
+        },
+        "pending_export_detected": {
+          "type": "boolean",
+          "const": false
+        }
+      }
+    },
+    "executionPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "human_review_required",
+        "idempotency",
+        "transaction_policy",
+        "git_policy",
+        "synchronization_policy",
+        "failure_policy",
+        "excluded_content"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "const": "AUTOMATIC"
+        },
+        "human_review_required": {
+          "type": "boolean",
+          "const": false
+        },
+        "idempotency": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "transaction_policy": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "git_policy": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "synchronization_policy": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure_policy": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "excluded_content": {
+          "type": "array",
+          "allOf": [
+            {
+              "contains": {
+                "const": "Test scripts"
+              },
+              "minContains": 1
+            },
+            {
+              "contains": {
+                "const": "Test cases"
+              },
+              "minContains": 1
+            },
+            {
+              "contains": {
+                "const": "Manual review tasks"
+              },
+              "minContains": 1
+            },
+            {
+              "contains": {
+                "const": "Objects considered but not required"
+              },
+              "minContains": 1
+            },
+            {
+              "contains": {
+                "const": "Alternative architectures"
+              },
+              "minContains": 1
+            }
+          ],
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "repositoryFinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "sap_object_type",
+        "sap_object_name",
+        "package",
+        "repository_path",
+        "content_hash",
+        "active_status",
+        "current_purpose",
+        "current_consumers",
+        "current_configuration_keys",
+        "relationship_to_requirement",
+        "implementation_decision",
+        "decision_reason",
+        "dependent_objects"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "sap_object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sap_object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "package": {
+          "type": "string"
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "content_hash": {
+          "type": "string"
+        },
+        "active_status": {
+          "type": "string",
+          "enum": [
+            "ACTIVE",
+            "INACTIVE",
+            "NOT_APPLICABLE",
+            "UNKNOWN_AFTER_REFRESH"
+          ]
+        },
+        "current_purpose": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "current_consumers": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "current_configuration_keys": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "relationship_to_requirement": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "implementation_decision": {
+          "type": "string",
+          "enum": [
+            "REUSE",
+            "MODIFY",
+            "COPY",
+            "REPLACE",
+            "DELETE",
+            "LEAVE_UNCHANGED"
+          ]
+        },
+        "decision_reason": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "dependent_objects": {
+          "$ref": "#/$defs/stringArray"
+        }
+      }
+    },
+    "assumption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "assumption",
+        "source_basis",
+        "repository_evidence",
+        "automatic_precondition",
+        "failure_code"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "assumption": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_basis": {
+          "$ref": "#/$defs/sourceBasis"
+        },
+        "repository_evidence": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "automatic_precondition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure_code": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "failurePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "failure_code",
+        "failure_message",
+        "failure_behaviour",
+        "retryability",
+        "rollback_rule",
+        "dependent_action_rule"
+      ],
+      "properties": {
+        "failure_code": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure_message": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure_behaviour": {
+          "$ref": "#/$defs/failureBehaviour"
+        },
+        "retryability": {
+          "$ref": "#/$defs/retryability"
+        },
+        "rollback_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "dependent_action_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "preflightResolver": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "resolver",
+        "target",
+        "inputs",
+        "lookup_mechanism",
+        "repository_evidence",
+        "success_condition",
+        "outputs",
+        "dependent_objects",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "resolver": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "target": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "inputs": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "lookup_mechanism": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_evidence": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "success_condition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "outputs": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "dependent_objects": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "type",
+        "optional",
+        "default"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "optional": {
+          "type": "boolean"
+        },
+        "default": {}
+      }
+    },
+    "returningParameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "type"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "type": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "visibility",
+        "static",
+        "parameters",
+        "source_code"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "PUBLIC",
+            "PROTECTED",
+            "PRIVATE",
+            "INTERFACE"
+          ]
+        },
+        "static": {
+          "type": "boolean"
+        },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "importing",
+            "exporting",
+            "changing",
+            "returning",
+            "raising"
+          ],
+          "properties": {
+            "importing": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/parameter"
+              }
+            },
+            "exporting": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/parameter"
+              }
+            },
+            "changing": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/parameter"
+              }
+            },
+            "returning": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "maxProperties": 0
+                },
+                {
+                  "$ref": "#/$defs/returningParameter"
+                }
+              ]
+            },
+            "raising": {
+              "$ref": "#/$defs/stringArray"
+            }
+          }
+        },
+        "source_code": {
+          "type": "string"
+        }
+      }
+    },
+    "generatedObject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_type",
+        "object_name",
+        "generator",
+        "source_object",
+        "generation_action",
+        "expected_repository_path",
+        "activation_requirement",
+        "transport_behaviour",
+        "commit_generated_content",
+        "verification_rule",
+        "failure_code"
+      ],
+      "properties": {
+        "object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "generator": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_object": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "generation_action": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "expected_repository_path": {
+          "type": "string"
+        },
+        "activation_requirement": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "transport_behaviour": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "commit_generated_content": {
+          "type": "boolean"
+        },
+        "verification_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure_code": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "repositoryObject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "classification",
+        "source_basis",
+        "target_system",
+        "object_type",
+        "repository_object_code",
+        "object_name",
+        "parent_object",
+        "package",
+        "repository_path",
+        "existing_content_hash",
+        "operation",
+        "description",
+        "business_requirements_satisfied",
+        "technical_details",
+        "sub_objects",
+        "generated_objects",
+        "dependencies",
+        "activation_preconditions",
+        "idempotency_rule",
+        "failure",
+        "reason_required",
+        "source_reference"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "classification": {
+          "$ref": "#/$defs/classification"
+        },
+        "source_basis": {
+          "$ref": "#/$defs/sourceBasis"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_object_code": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "parent_object": {
+          "type": "string"
+        },
+        "package": {
+          "type": "string"
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "existing_content_hash": {
+          "type": "string"
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "CREATE",
+            "CREATE_OR_REUSE",
+            "CREATE_OR_UPDATE",
+            "COPY",
+            "COPY_AND_EXTEND",
+            "GENERATE",
+            "REGISTER",
+            "ACTIVATE",
+            "VERIFY",
+            "DELETE",
+            "REPLACE",
+            "RENAME"
+          ]
+        },
+        "description": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "business_requirements_satisfied": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "technical_details": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "definition_source",
+            "implementation_source",
+            "complete_resulting_source",
+            "source_patch",
+            "language",
+            "interfaces",
+            "superclass",
+            "attributes",
+            "types",
+            "constants",
+            "events",
+            "methods",
+            "database_access",
+            "api_access",
+            "runtime_context",
+            "locking",
+            "transaction_handling",
+            "logging",
+            "authorization_checks",
+            "performance_controls",
+            "result_protocol",
+            "generation_instructions"
+          ],
+          "properties": {
+            "definition_source": {
+              "type": "string"
+            },
+            "implementation_source": {
+              "type": "string"
+            },
+            "complete_resulting_source": {
+              "type": "string"
+            },
+            "source_patch": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            },
+            "interfaces": {
+              "$ref": "#/$defs/stringArray"
+            },
+            "superclass": {
+              "type": "string"
+            },
+            "attributes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/freeObject"
+              }
+            },
+            "types": {
+              "type": "array",
+              "items": {}
+            },
+            "constants": {
+              "type": "array",
+              "items": {}
+            },
+            "events": {
+              "type": "array",
+              "items": {}
+            },
+            "methods": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/method"
+              }
+            },
+            "database_access": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/freeObject"
+              }
+            },
+            "api_access": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/freeObject"
+              }
+            },
+            "runtime_context": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "locking": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "transaction_handling": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "logging": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "authorization_checks": {
+              "type": "array",
+              "items": {}
+            },
+            "performance_controls": {
+              "type": "array",
+              "items": {}
+            },
+            "result_protocol": {
+              "$ref": "#/$defs/freeObject"
+            },
+            "generation_instructions": {
+              "$ref": "#/$defs/freeObject"
+            }
+          }
+        },
+        "sub_objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/freeObject"
+          }
+        },
+        "generated_objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/generatedObject"
+          }
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "activation_preconditions": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        },
+        "reason_required": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_reference": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "configurationChange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "classification",
+        "source_basis",
+        "target_system",
+        "configuration_activity",
+        "img_path",
+        "transaction_or_app",
+        "table_view_or_cluster",
+        "repository_path",
+        "client_dependency",
+        "operation",
+        "key_fields",
+        "before_values",
+        "after_values",
+        "language_dependent_values",
+        "source_row_selection",
+        "row_generation_rule",
+        "transport_object_key",
+        "validation_rule",
+        "dependencies",
+        "idempotency_rule",
+        "failure",
+        "rollback_rule",
+        "reason_required",
+        "source_reference"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "classification": {
+          "$ref": "#/$defs/classification"
+        },
+        "source_basis": {
+          "$ref": "#/$defs/sourceBasis"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "configuration_activity": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "img_path": {
+          "type": "string"
+        },
+        "transaction_or_app": {
+          "type": "string"
+        },
+        "table_view_or_cluster": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_path": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "client_dependency": {
+          "type": "string",
+          "enum": [
+            "CLIENT_DEPENDENT",
+            "CROSS_CLIENT",
+            "TENANT_LEVEL"
+          ]
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "INSERT",
+            "UPDATE",
+            "UPSERT",
+            "DELETE",
+            "COPY",
+            "GENERATE",
+            "ASSIGN"
+          ]
+        },
+        "key_fields": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "before_values": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "after_values": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "language_dependent_values": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "source_row_selection": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "row_generation_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "transport_object_key": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "validation_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        },
+        "rollback_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "reason_required": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_reference": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "repositoryFileChange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "repository_path",
+        "sap_object_type",
+        "sap_object_name",
+        "operation",
+        "file_format",
+        "encoding",
+        "line_endings",
+        "existing_content_hash",
+        "expected_content_hash",
+        "source_patch",
+        "complete_resulting_content",
+        "generator",
+        "dependencies",
+        "synchronization_target",
+        "idempotency_rule",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "repository_path": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sap_object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sap_object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "operation": {
+          "type": "string",
+          "enum": [
+            "CREATE",
+            "UPDATE",
+            "DELETE",
+            "RENAME",
+            "GENERATE"
+          ]
+        },
+        "file_format": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "encoding": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "line_endings": {
+          "type": "string",
+          "enum": [
+            "LF",
+            "CRLF",
+            "BINARY",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "existing_content_hash": {
+          "type": "string"
+        },
+        "expected_content_hash": {
+          "type": "string"
+        },
+        "source_patch": {
+          "type": "string"
+        },
+        "complete_resulting_content": {
+          "type": "string"
+        },
+        "generator": {
+          "type": "string"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "synchronization_target": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "integrationObject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "classification",
+        "source_basis",
+        "source_system",
+        "target_system",
+        "integration_type",
+        "object_type",
+        "object_name",
+        "repository_path",
+        "operation",
+        "protocol",
+        "message_format",
+        "source_code_or_definition",
+        "mapping",
+        "authentication",
+        "error_handling",
+        "retry_handling",
+        "duplicate_handling",
+        "monitoring",
+        "dependencies",
+        "idempotency_rule",
+        "failure",
+        "reason_required",
+        "source_reference"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "classification": {
+          "$ref": "#/$defs/classification"
+        },
+        "source_basis": {
+          "$ref": "#/$defs/sourceBasis"
+        },
+        "source_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "integration_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "operation": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "protocol": {
+          "type": "string"
+        },
+        "message_format": {
+          "type": "string"
+        },
+        "source_code_or_definition": {
+          "type": "string"
+        },
+        "mapping": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "authentication": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "error_handling": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "retry_handling": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "duplicate_handling": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "monitoring": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        },
+        "reason_required": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_reference": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "securityObject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "classification",
+        "source_basis",
+        "target_system",
+        "object_type",
+        "object_name",
+        "repository_path",
+        "operation",
+        "fields_or_permissions",
+        "assignments",
+        "dependencies",
+        "idempotency_rule",
+        "failure",
+        "reason_required",
+        "source_reference"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "classification": {
+          "$ref": "#/$defs/classification"
+        },
+        "source_basis": {
+          "$ref": "#/$defs/sourceBasis"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "operation": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "fields_or_permissions": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "assignments": {
+          "type": "array",
+          "items": {}
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        },
+        "reason_required": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source_reference": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    },
+    "operationalObject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "classification",
+        "target_system",
+        "object_type",
+        "object_name",
+        "repository_path",
+        "operation",
+        "details",
+        "dependencies",
+        "idempotency_rule",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "classification": {
+          "$ref": "#/$defs/classification"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "object_type": {
+          "type": "string",
+          "enum": [
+            "DEPLOYMENT_ACTION",
+            "GENERATION_ACTION",
+            "ACTIVATION_ACTION",
+            "JOB",
+            "VARIANT",
+            "LOG_OBJECT",
+            "SCHEDULE",
+            "MONITORING_OBJECT",
+            "TRANSPORT_ACTION"
+          ]
+        },
+        "object_name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "operation": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "details": {
+          "$ref": "#/$defs/freeObject"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "idempotency_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "synchronizationAction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "action",
+        "source",
+        "target",
+        "objects",
+        "success_condition",
+        "verification_method",
+        "retry_rule",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "action": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "source": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "target": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "objects": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "success_condition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "verification_method": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "retry_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "activationStep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "target_system",
+        "action",
+        "objects",
+        "dependencies",
+        "success_condition",
+        "verification_method",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "target_system": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "action": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "objects": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "success_condition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "verification_method": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "roundTripValidation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sequence",
+        "sap_object",
+        "repository_path",
+        "expected_hash",
+        "exported_hash",
+        "comparison_rule",
+        "success_condition",
+        "failure"
+      ],
+      "properties": {
+        "sequence": {
+          "$ref": "#/$defs/sequence"
+        },
+        "sap_object": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "repository_path": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "expected_hash": {
+          "type": "string"
+        },
+        "exported_hash": {
+          "type": "string"
+        },
+        "comparison_rule": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "success_condition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "failure": {
+          "$ref": "#/$defs/failurePolicy"
+        }
+      }
+    },
+    "objectCountSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mandatory_repository_objects",
+        "modified_existing_repository_objects",
+        "new_repository_objects",
+        "deleted_repository_objects",
+        "configuration_changes",
+        "repository_file_changes",
+        "integration_objects",
+        "security_objects",
+        "operational_objects",
+        "source_code_objects",
+        "methods_with_complete_source",
+        "generated_objects",
+        "test_objects",
+        "manual_steps"
+      ],
+      "properties": {
+        "mandatory_repository_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "modified_existing_repository_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new_repository_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "deleted_repository_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "configuration_changes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repository_file_changes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "integration_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "security_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operational_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_code_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "methods_with_complete_source": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "generated_objects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "test_objects": {
+          "type": "integer",
+          "const": 0
+        },
+        "manual_steps": {
+          "type": "integer",
+          "const": 0
+        }
+      }
+    },
+    "coverageCheck": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement",
+        "requirement_type",
+        "satisfied_by",
+        "repository_evidence",
+        "coverage_status",
+        "explanation"
+      ],
+      "properties": {
+        "requirement": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "requirement_type": {
+          "type": "string",
+          "enum": [
+            "FUNCTIONAL",
+            "TECHNICAL",
+            "SECURITY",
+            "PERFORMANCE",
+            "INTEGRATION",
+            "OUTPUT",
+            "WORKFLOW",
+            "OPERATIONAL"
+          ]
+        },
+        "satisfied_by": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "repository_evidence": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "coverage_status": {
+          "type": "string",
+          "enum": [
+            "COVERED",
+            "UNRESOLVED"
+          ]
+        },
+        "explanation": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      }
+    }
+  }
+}
